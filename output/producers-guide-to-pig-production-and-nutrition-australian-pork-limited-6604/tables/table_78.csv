@@ -1,0 +1,10 @@
+,Ratios of av. AA to av. Lysine^.DE (MJ/kg),Ratios of av. AA to av. Lysine^.Av. lys. /DE (g/MJ),Ratios of av. AA to av. Lysine^.Meth.,Ratios of av. AA to av. Lysine^.Meth/ cys.,Ratios of av. AA to av. Lysine^.Threo.,Ratios of av. AA to av. Lysine^.Iso.,Ratios of av. AA to av. Lysine^.Tryp.,Comment.
+Creep,15.5,0.95,0.33,0.60,0.67,0.57,0.22,
+Weaner 1,15.2,0.85,0.33,0.60,0.65,0.55,0.21,
+Weaner 2,14.8,0.78,0.34,0.62,0.65,0.55,0.20,
+Porker*,14.5,0.72,0.34,0.62,0.65,0.55,0.20,Optional
+Grower 1,14.2,0.69,0.34,0.63,0.65,0.55,0.19,For males
+Grower 2,13.8,0.65,0.35,0.65,0.67,0.55,0.19,For females
+Finisher 1,14.0,0.60,0.35,0.65,0.70,0.55,0.18,For males
+Finisher 2,13.5,0.56,0.36,0.66,0.70,0.55,0.18,For females
+Pre-sale*,13.2,0.52,0.36,0.66,0.69,0.55,0.18,Optional

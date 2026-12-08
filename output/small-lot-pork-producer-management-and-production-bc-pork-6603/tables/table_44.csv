@@ -1,0 +1,11 @@
+DISEASE,WHAT IS IT?,HUMAN HEALTH RISK?,ANIMAL HEALTH RISK?,CANADIAN ECONOMY AND TRADE RISK?
+African swine fever*,Viral disease that causes massive mortality of pigs.,✘,✔,✔
+Anthrax,Bacterial disease that can cause respiratory disease and death in pigs and people.,✔,✔,✔
+Brucellosis,Bacterial disease that causes reproductive losses in swine and illness in humans.,✔,✔,✔
+Classical Swine Fever,Viral disease that causes massive mortality of pigs.,✘,✔,✔
+"Cysticercosis ""Taenia solium""",Parasitic disease that can infect humans if infected meat is consumed undercooked.,✔,✔,✔
+Foot and Mouth Disease,"Highly contagious viral disease that causes painful vesicles around the mouth and snout, feet, and teats of pigs and ruminants.",✘,✔,✔
+"Pseudorabies ""Aujeszky's disease""","Viral disease that causes neurological disease in pigs and ""rabies-like"" disease in other species.",✘,✔,✔
+Rabies,Viral disease that causes neurological disease and death in pigs. Other species including humans can become infected.,✔,✔,✔
+Swine Vesicular stomatitis,"Contagious viral disease that causes painful vesicles around the mouth and snout, feet, and teats of pigs. Looks the same as Foot and Mouth Disease (FMD).",✘,✔,✔
+Trichinellosis,Parasitic disease that can infect humans if infected meat is consumed undercooked.,✔,✔,✔

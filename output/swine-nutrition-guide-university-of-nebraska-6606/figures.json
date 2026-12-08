@@ -1,0 +1,30 @@
+[
+  {
+    "id": "figure_01",
+    "page": 3,
+    "file": "figures/figure_01.png",
+    "caption": "Figure 1. Factors that were considered when developing nutrient recommendations.",
+    "description": ""
+  },
+  {
+    "id": "figure_02",
+    "page": 40,
+    "file": "figures/figure_02.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_03",
+    "page": 44,
+    "file": "figures/figure_03.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_04",
+    "page": 44,
+    "file": "figures/figure_04.png",
+    "caption": "",
+    "description": ""
+  }
+]

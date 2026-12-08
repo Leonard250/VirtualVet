@@ -1,0 +1,6 @@
+DISEASE,WHAT IS IT?,HUMAN HEALTH RISK?,ANIMAL HEALTH RISK?,CANADIAN ECONOMY AND TRADE RISK?
+"Porcine Epidemic Diarrhea (PED), Transmissible Gastroenteritis (TGE), Swine delta corona virus (SDCV)","Group of viral diseases that cause diarrhea and up to 100% mortality in nursing piglets (PED, TGE).",✘,✔,✔
+Rabies,Viral disease that causes neurological disease and death in pigs. Other species including humans can become infected.,✔,✔,✔
+Salmonella,Bacterial disease that can cause diarrhea or sepsis in swine. Contamination of pork products can lead to human food poisoning.,✔,✔,✔
+Toxin Ingestion,"Clinical syndromes can arise in pigs that can lead to pork contamination if pigs ingest the following: asbestos, creosote, dioxins, fuel, lead, or poly- chlorinated biphenyls.",✘,✔,✔
+Swine Influenza,"Viral disease that causes upper respiratory tract infection in swine. There are multiple flu strains amongst pigs, birds, humans, and other species. Humans cannot get the flu from eating pork.","? Although uncommon, humans can get the flu by interacting with pigs who have the flu. Humans CANNOT get the flu from eating pork.",✔,✔

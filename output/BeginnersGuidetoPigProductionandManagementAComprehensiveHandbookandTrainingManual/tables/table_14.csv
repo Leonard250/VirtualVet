@@ -1,0 +1,9 @@
+Field,Details
+Date,Date of breeding or AI
+Sow ID,Identification number of the sow
+Boar ID,Identification number of the boar
+Estrus Date,Date when the sow was in heat
+Breeding Method,Natural mating or artificial insemination (AI)
+Pregnancy Status,Confirmed/Not Confirmed
+Expected Farrowing Date,Estimated date of farrowing
+Notes,Any additional observations or issues

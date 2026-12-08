@@ -1,0 +1,33 @@
+9.,Final carcase values:.Carcase value,Final carcase values:.Carcase value,Final carcase values:.Example Measurements
+,Average slaughter age (wks),Average slaughter age (wks),21
+,Ave carcase weight (kg),Ave carcase weight (kg),98
+,Ave P2 Backfat (mm),Ave P2 Backfat (mm),11
+,Backfat range (mm),Backfat range (mm),7 to 19
+,Backfat variance (%),Backfat variance (%),18%
+,Gradings,Gradings,
+,1. less than 7 mm,1. less than 7 mm,9%
+,2. 8-12 mm,2. 8-12 mm,66%
+,3. 13-14 mm,3. 13-14 mm,15%
+,4. 15 mm or more,4. 15 mm or more,10%
+,"How are you pigs sold (e.g. under contract, at live market etc.)?","How are you pigs sold (e.g. under contract, at live market etc.)?","How are you pigs sold (e.g. under contract, at live market etc.)?"
+,At what liveweight/backfat do you get penalised?,At what liveweight/backfat do you get penalised?,At what liveweight/backfat do you get penalised?
+10,Estimated feed used:,Estimated feed used:,Estimated feed used:
+,Growth stage,Diet name,(kg/pig/day)
+,Weaner 1,,
+,Weaner 2,,
+,Weaner 3,,
+,Grower 1,,
+,Grower 2,,
+,Finisher 1,,
+,Finisher 2,,
+,Pre-sale,,
+11,Water:,Water:,Water:
+,Source:,Source:,Source:
+,Quality:,Quality:,Quality:
+,Parameter,Parameter,Parameter
+,Conductivity (Ecs),Conductivity (Ecs),Conductivity (Ecs)
+,Total dissolved solids (ppm),Total dissolved solids (ppm),Total dissolved solids (ppm)
+,Chloride (ppm),Chloride (ppm),Chloride (ppm)
+,Total hardness (ppm),Total hardness (ppm),Total hardness (ppm)
+,"Iron (Fe, ppm)","Iron (Fe, ppm)","Iron (Fe, ppm)"
+,Total colony forming units (CFU/ml),Total colony forming units (CFU/ml),Total colony forming units (CFU/ml)

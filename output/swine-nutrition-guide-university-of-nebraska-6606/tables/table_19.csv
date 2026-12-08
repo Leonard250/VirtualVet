@@ -1,0 +1,21 @@
+"Type of diet.Body wt, lb",Starter.8 to 45,Grower.45 to 130,Finisher.130 to 250,Breeding.
+- - - - - - Minerals,- - - - - -,- - - - Additions,- - - - - - - -,- - - - - - - -
+"Salt, %",.3 c,.3,.3,.5
+"Copper, ppm",10,8,6,10
+"Iodine, ppm",.25,.2,.15,.25
+"Iron, ppm",125,100,75,125
+"Manganese, ppm",15,12,9,30
+"Selenium, ppm d",.3,.3,.3,.3
+"Zinc, ppm",125,100,75,125
+Vitamins,,,,
+"Vitamin A, IU/lb",2500,2000,1500,3000
+"Vitamin D 3 , IU/lb",250,200,150,300
+"Vitamin E, IU/lb",14,11,8.5,30
+"Vitamin K, mg/lb e",2,1.6,1.2,2
+"Riboflavin, mg/lb",5,4,3,5
+"Niacin, mg/lb",15,12,9,15
+"Pantothenic acid, mg/lb",10,8,6,10
+"Choline, mg/lb",0 f,0,0,250
+"Biotin, mg/lb",0,0,0,.1
+"Vitamin B 12 , mg/lb",.015,.012,.009,.01
+"Folic acid, mg/lb",0,0,0,.75

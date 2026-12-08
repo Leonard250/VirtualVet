@@ -1,0 +1,26 @@
+Analysis,Result*,Unit of measure,Method,Detection limit
+Electrical Conductivity,3223,uS/cm,WAT001/WAT003,
+pH,8.34,pH units,WAT001/WAT003,
+Total dissolved ions,2060,mg/L,WAT022-006,0.100
+Bicarbonate alkalinity,1526.3,mg CaCO3/L,WAT005-1,1.0
+Total alkalinity,1558,mg CaCO3/L,WAT005-1,1
+Saturation index,0,,SAT001,
+Chloride,228,mg/L,ANL001,1
+Fluoride,4,mg/L,ANL001,1
+Nitrate,<1,mg/L,ANL001,1
+Nitrite,<1,mg/L,ANL001,1
+Sulphate,<1,mg/L,ANL001,1
+Salt from chloride,376,mg/L,ANL001,1
+Aluminium,0.87,mg/L,MIN001,0.10
+Boron,0.92,mg/L,MIN001,0.010
+Calcium,1,mg/L,MIN001,1
+Copper,<0.1,mg/L,MIN001,0.10
+Iron,0.38,mg/L,MIN001,0.10
+Magnesium,<1,mg/L,MIN001,1
+Manganese,<0.01,mg/L,MIN001,0.010
+Molybdenum,<0.05,mg/L,MIN001,0.050
+Phosphorus,<1,mg/L,MIN001,1
+Potassium,4,mg/L,MIN001,1
+Sodium,980,mg/L,MIN001,1.0
+Sulphur,<1,mg/L,MIN001,1.0
+Zinc,<0.01,mg/L,MIN001,0.010

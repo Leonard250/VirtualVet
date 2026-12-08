@@ -1,0 +1,44 @@
+[
+  {
+    "id": "figure_01",
+    "page": 1,
+    "file": "figures/figure_01.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_02",
+    "page": 1,
+    "file": "figures/figure_02.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_03",
+    "page": 12,
+    "file": "figures/figure_03.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_04",
+    "page": 18,
+    "file": "figures/figure_04.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_05",
+    "page": 75,
+    "file": "figures/figure_05.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_06",
+    "page": 78,
+    "file": "figures/figure_06.png",
+    "caption": "",
+    "description": ""
+  }
+]

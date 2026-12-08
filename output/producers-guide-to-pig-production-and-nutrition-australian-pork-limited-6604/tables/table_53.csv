@@ -1,0 +1,24 @@
+Parameter,Recommended for pigs,Risk level for pigs
+pH,6.5-8.5,<6.5 or >8.5
+Conductivity (ECs/m),<3125,>4690
+Total dissolved solids (ppm),<1000,>3000**
+Total Hardness (ppm),60-200,<60 or >200
+Ammonia (ppm),<1,>2
+Nitrate (ppm),<100,>100
+Nitrite (ppm),<10,>10
+Chloride (ppm),<250,>1000
+Salt (mg/L),<400,>2000
+Iron (ppm),<0.3,>0.5
+Manganese (ppm),<0.05,>0.1
+Sulphate (ppm),<250,>500
+Fluoride (ppm),<2-3,
+Sodium (ppm),<150,
+Magnesium (ppm),<400,
+Potassium (ppm),<3,
+Calcium (ppm),<1000,
+Zinc (ppm),<40,
+Copper (ppm),<0.01,
+Selenium,<0.05,
+Phosphorous,<7.8,
+E. coli (CFU/ml),0,
+Total CFU (CFU/ml),"<10,000 (@ 22 °C)",

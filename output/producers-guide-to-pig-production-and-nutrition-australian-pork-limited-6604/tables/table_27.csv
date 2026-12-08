@@ -1,0 +1,13 @@
+Indicator,Possible (target),Comment
+Average pigs sold/sow/year,25-30,
+Average sale liveweight (kg),100-110,Depends on market
+Average carcase weight (kg),75-85,Depends on market
+Average age at sale (weeks),19-22,Depends on final weight
+"Average growth rate - birth to sale (ADG, g/d)",700-750,Depends on final weight
+Total feed used/pig sold (kg),250-300,Includes breeder feed and depends on pigs sold and market weight
+Herd feed conversion ratio (HFCR; carcase weight),3.2-3.5,
+Average cost of feed/tonne ($),400.00,Highly variable
+Cost of production (COP; $/kg HSCW),2.30-2.80,"Depends on feed cost, HFCR, kg sold etc."
+Average net price received ($/kg),2.80-3.20,Highly variable
+Average margin/pig ($),+36.00^,
+Average profit/sow/year ($),+990.00^,

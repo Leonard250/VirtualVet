@@ -1,0 +1,28 @@
+Ingredient.,Starter 1/ transition a (8 to 13 lb).1,Starter 2 (13 to 25 lb) b.1,Starter 2 (13 to 25 lb) b.2,Starter 3 (25 to 45 lb) b.1,Starter 3 (25 to 45 lb) b.2
+Corn,605,891,882,1209,1044
+"Soybean meal, 44% CP",189,620,615,712,720
+Soy protein concentrate,60,,,,
+"Dried whey, edible",550,300,300,,100
+"Plasma proteins, spray-dried",120,,,,
+Oat groats,250,,,,
+"Fish meal, select menhaden",100,,80,,
+"Blood meal, spray-dried",,50,,,
+Fat (stabilized),60,60,60,,60
+L-Lysine·HCl,3,1,1,1,1
+DL-methionine,2,2,1,,
+Dicalcium phosphate,,,,,
+"(22% Ca, 18.5% P)",11,25,13,24,22
+Limestone,13,18,15,19,18
+Salt,2,4,4,6,6
+Vitamin mix c,5,5,5,5,5
+Trace mineral mix c,3,3,3,3,3
+Copper sulfate,,1,1,1,1
+Zinc oxide (72% Zn),7,,,,
+Antibiotic,20,20,20,20,20
+Total,2000,2000,2000,2000,2000
+Calculated analysis:,,,,,
+"Lysine, %",1.55,1.35,1.35,1.20,1.24
+"Lysine:calorie, g/Mcal ME",4.6,4.0,4.0,3.7,3.7
+"Protein, %",21.6,21.4,21.6,20.7,20.8
+"Calcium, %",.90,.85,.85,.75,.75
+"Phosphorus, %",.77,.67,.67,.62,.62

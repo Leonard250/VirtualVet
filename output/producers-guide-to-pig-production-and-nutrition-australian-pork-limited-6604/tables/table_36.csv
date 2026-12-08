@@ -1,0 +1,6 @@
+Parameter,Conditions,Target
+Air temperature,30 to 60 kg LW,20-24 °C
+,60 to 120 kg LW,15-22 °C
+Air movement,If temperature is optimal,0.2 m/sec
+,If temperature is elevated,0.5 m/sec
+Humidity,,60-80%

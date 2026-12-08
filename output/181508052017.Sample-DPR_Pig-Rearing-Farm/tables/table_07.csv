@@ -1,0 +1,27 @@
+Assumptions.Particulars,Assumptions.Unit,Assumptions.Quantity/ Amount
+Rearing Capacity,No.,200
+Marketable age of piglets,No. Of days,240
+Shed for Piglets @ 25 Sq.ft per piglet for 200 piglets,Rs./Sq.ft,200
+Store room 250 Sq.ft,Rs./Sq.ft,200
+Purchase price of piglets,Rs./Piglet,5000
+Sale price of Pig,Rs./Kg,250
+Mortality,Per cent,10%
+Equipment cost for piglets (200 nos.),Rs. / Piglet,100
+"Medicine, Vaccine cost",Rs. per animal/year,200
+Labour cost,Rs./month/per person,10000
+Feed requirement (Conc.) for 240 days,Kg/Piglet/day,1.00
+Feed Requirement (Roughage/Kitchen Waste),Kg/Piglet/day,1.00
+Feed Ratio (Conc: Roughage/Kitchen Waste),,50:50
+Concentrate feed cost,Rs./kg,20
+Roughage/Kitchen waste feed cost,Rs./kg,3.00
+No. Of gunny bags per ton feed,No./Ton,20
+sale price of gunny bag,Rs/bag,10
+Interest rate on term loan,Percent,10.85%
+Loan period (including one year moratorium on repayment of principal),years,8
+Weight at marketable age,Kg/Piglet,65
+Feed quantity per year,Tonnes,48
+No. Of gunny bag per year,,960
+Insurance,Percentage on Purchase Price,5%
+Vehicle for transport and feed collection,Rs. Per year,100000
+Charges for hiring Veterinary Doctor,Rs. Per month,20000
+Rate of Interest on Working capital,percentage,10%

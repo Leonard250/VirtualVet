@@ -1,0 +1,10 @@
+0,1
+Field,Details
+Date,Date of health check or treatment
+Pig ID,Identification number of the pig
+Health Issue,Description of the health issue
+Treatment Administered,Medication or treatment provided
+Dosage,Dosage of medication or treatment
+Veterinarian,Name of the veterinarian (if applicable)
+Follow-up Date,Date for next check or follow-up
+Notes,Additional observations or recommendations

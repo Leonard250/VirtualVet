@@ -1,0 +1,8 @@
+Feeding phase.,Age (w).,Weight (kg).,Gain (g/d).,FI (kg/d).,FCR.,Feed usage/pig (kg).C,Feed usage/pig (kg).W1,Feed usage/pig (kg).W2,Feed usage/pig (kg).G2,Feed usage/pig (kg).F2,Feed usage/pig (kg).P/S
+Creep,3-5*,6-10.5,360,0.40,1.10,3.3*,,,,,
+Wean 1,6-7,10.5-16.5,430,0.59,1.37,,8.3,,,,
+Wean 2,8-10,16.5-31.5,714,1.26,1.77,,27.7,,,,
+Grow 2,11-13,31.5-49.6,862,1.79,2.08,,,37.6,,,
+Fin 2,14-17,49.6-75.1,911,2.15,2.36,,,,,60.2,
+P/sale,18-21,75.1-102.1,964,2.50,2.59,,,,,,70
+Total,,,,,,,,,,,207.1

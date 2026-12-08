@@ -1,0 +1,8 @@
+Field,Details
+Date,Date of weight measurement
+Pig ID,Identification number of the pig ONLY
+Weight,Weight of the pig
+Age,Age of the pig at the time of measurement
+Growth Rate,Rate of weight gain (if applicable)
+Feed Intake,Amount of feed consumed (if applicable)
+Notes,Any additional observations or issues

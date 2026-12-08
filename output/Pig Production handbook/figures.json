@@ -1,0 +1,1248 @@
+[
+  {
+    "id": "figure_01",
+    "page": 1,
+    "file": "figures/figure_01.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_02",
+    "page": 1,
+    "file": "figures/figure_02.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_03",
+    "page": 1,
+    "file": "figures/figure_03.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_04",
+    "page": 1,
+    "file": "figures/figure_04.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_05",
+    "page": 3,
+    "file": "figures/figure_05.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_06",
+    "page": 3,
+    "file": "figures/figure_06.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_07",
+    "page": 3,
+    "file": "figures/figure_07.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_08",
+    "page": 9,
+    "file": "figures/figure_08.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_09",
+    "page": 9,
+    "file": "figures/figure_09.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_10",
+    "page": 10,
+    "file": "figures/figure_10.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_11",
+    "page": 10,
+    "file": "figures/figure_11.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_12",
+    "page": 10,
+    "file": "figures/figure_12.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_13",
+    "page": 11,
+    "file": "figures/figure_13.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_14",
+    "page": 11,
+    "file": "figures/figure_14.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_15",
+    "page": 12,
+    "file": "figures/figure_15.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_16",
+    "page": 12,
+    "file": "figures/figure_16.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_17",
+    "page": 12,
+    "file": "figures/figure_17.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_18",
+    "page": 13,
+    "file": "figures/figure_18.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_19",
+    "page": 13,
+    "file": "figures/figure_19.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_20",
+    "page": 14,
+    "file": "figures/figure_20.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_21",
+    "page": 14,
+    "file": "figures/figure_21.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_22",
+    "page": 15,
+    "file": "figures/figure_22.png",
+    "caption": "Cross breed between Exotic and local breed",
+    "description": ""
+  },
+  {
+    "id": "figure_23",
+    "page": 15,
+    "file": "figures/figure_23.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_24",
+    "page": 15,
+    "file": "figures/figure_24.png",
+    "caption": "Cross breed between wild boar and local breed ( Hurra )",
+    "description": ""
+  },
+  {
+    "id": "figure_25",
+    "page": 15,
+    "file": "figures/figure_25.png",
+    "caption": "Cross breed between Yorkshire and local breed ( Chwanche )",
+    "description": ""
+  },
+  {
+    "id": "figure_26",
+    "page": 15,
+    "file": "figures/figure_26.png",
+    "caption": "Cross breed between local and landrace.",
+    "description": ""
+  },
+  {
+    "id": "figure_27",
+    "page": 15,
+    "file": "figures/figure_27.png",
+    "caption": "Cross breed between Exotic and local breed ( Hurra )",
+    "description": ""
+  },
+  {
+    "id": "figure_28",
+    "page": 17,
+    "file": "figures/figure_28.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_29",
+    "page": 18,
+    "file": "figures/figure_29.png",
+    "caption": "Piglets born",
+    "description": ""
+  },
+  {
+    "id": "figure_30",
+    "page": 19,
+    "file": "figures/figure_30.png",
+    "caption": "Less and Smaller piglets born",
+    "description": ""
+  },
+  {
+    "id": "figure_31",
+    "page": 20,
+    "file": "figures/figure_31.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_32",
+    "page": 20,
+    "file": "figures/figure_32.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_33",
+    "page": 21,
+    "file": "figures/figure_33.png",
+    "caption": "Cross bread piglets borne from Hampshire and Duroc",
+    "description": ""
+  },
+  {
+    "id": "figure_34",
+    "page": 22,
+    "file": "figures/figure_34.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_35",
+    "page": 22,
+    "file": "figures/figure_35.png",
+    "caption": "Hampshire Female",
+    "description": ""
+  },
+  {
+    "id": "figure_36",
+    "page": 22,
+    "file": "figures/figure_36.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_37",
+    "page": 22,
+    "file": "figures/figure_37.png",
+    "caption": "Piglets borne from crosses between Hampshire and Landrace",
+    "description": ""
+  },
+  {
+    "id": "figure_38",
+    "page": 23,
+    "file": "figures/figure_38.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_39",
+    "page": 23,
+    "file": "figures/figure_39.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_40",
+    "page": 24,
+    "file": "figures/figure_40.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_41",
+    "page": 24,
+    "file": "figures/figure_41.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_42",
+    "page": 25,
+    "file": "figures/figure_42.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_43",
+    "page": 25,
+    "file": "figures/figure_43.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_44",
+    "page": 26,
+    "file": "figures/figure_44.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_45",
+    "page": 26,
+    "file": "figures/figure_45.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_46",
+    "page": 28,
+    "file": "figures/figure_46.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_47",
+    "page": 29,
+    "file": "figures/figure_47.png",
+    "caption": "First mating between 10 - 22 hrs of estrus",
+    "description": ""
+  },
+  {
+    "id": "figure_48",
+    "page": 29,
+    "file": "figures/figure_48.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_49",
+    "page": 30,
+    "file": "figures/figure_49.png",
+    "caption": "Too big male",
+    "description": ""
+  },
+  {
+    "id": "figure_50",
+    "page": 30,
+    "file": "figures/figure_50.png",
+    "caption": "Similar body size",
+    "description": ""
+  },
+  {
+    "id": "figure_51",
+    "page": 30,
+    "file": "figures/figure_51.png",
+    "caption": "Too small male",
+    "description": ""
+  },
+  {
+    "id": "figure_52",
+    "page": 30,
+    "file": "figures/figure_52.png",
+    "caption": "Similar body size",
+    "description": ""
+  },
+  {
+    "id": "figure_53",
+    "page": 33,
+    "file": "figures/figure_53.png",
+    "caption": "Newly born piglets being assisted to suckle",
+    "description": ""
+  },
+  {
+    "id": "figure_54",
+    "page": 33,
+    "file": "figures/figure_54.png",
+    "caption": "The navel of a piglet being dipped in iodine solution",
+    "description": ""
+  },
+  {
+    "id": "figure_55",
+    "page": 33,
+    "file": "figures/figure_55.png",
+    "caption": "A sow with her two-day-old piglets resting after suckling",
+    "description": ""
+  },
+  {
+    "id": "figure_56",
+    "page": 34,
+    "file": "figures/figure_56.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_57",
+    "page": 34,
+    "file": "figures/figure_57.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_58",
+    "page": 35,
+    "file": "figures/figure_58.png",
+    "caption": "Iron injection solution",
+    "description": ""
+  },
+  {
+    "id": "figure_59",
+    "page": 35,
+    "file": "figures/figure_59.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_60",
+    "page": 35,
+    "file": "figures/figure_60.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_61",
+    "page": 36,
+    "file": "figures/figure_61.png",
+    "caption": "Piglets in creep area warmed by an infra red bulb",
+    "description": ""
+  },
+  {
+    "id": "figure_62",
+    "page": 38,
+    "file": "figures/figure_62.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_63",
+    "page": 38,
+    "file": "figures/figure_63.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_64",
+    "page": 39,
+    "file": "figures/figure_64.png",
+    "caption": "A pig is held securely between the legs of the assistant with the scrotum exposed and testicles rounded out",
+    "description": ""
+  },
+  {
+    "id": "figure_65",
+    "page": 40,
+    "file": "figures/figure_65.png",
+    "caption": "Step 1: Wash and wipe the scrotum with a disinfectant",
+    "description": ""
+  },
+  {
+    "id": "figure_66",
+    "page": 40,
+    "file": "figures/figure_66.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_67",
+    "page": 40,
+    "file": "figures/figure_67.png",
+    "caption": "Step 2: Press one testicle against the scrotal skin to tighten the skin over the testicle. Make a cut, large enough to allow the testicle to be pushed out. Uses a very sharp and clean knife for the operation",
+    "description": ""
+  },
+  {
+    "id": "figure_68",
+    "page": 40,
+    "file": "figures/figure_68.png",
+    "caption": "Step 3: Pull the testicle out, so that the attached cord is also pulled to the outside.",
+    "description": ""
+  },
+  {
+    "id": "figure_69",
+    "page": 40,
+    "file": "figures/figure_69.png",
+    "caption": "Step 4: Hold the exposed testicle with the left hand while the cord is twisted twice.",
+    "description": ""
+  },
+  {
+    "id": "figure_70",
+    "page": 40,
+    "file": "figures/figure_70.png",
+    "caption": "Step 5: Cut the cord attached to the testicle by scraping away with the edge of the knife. There is more bleeding if the cord is cut in one stroke or sweep of the blade.",
+    "description": ""
+  },
+  {
+    "id": "figure_71",
+    "page": 41,
+    "file": "figures/figure_71.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_72",
+    "page": 42,
+    "file": "figures/figure_72.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_73",
+    "page": 42,
+    "file": "figures/figure_73.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_74",
+    "page": 42,
+    "file": "figures/figure_74.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_75",
+    "page": 42,
+    "file": "figures/figure_75.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_76",
+    "page": 42,
+    "file": "figures/figure_76.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_77",
+    "page": 42,
+    "file": "figures/figure_77.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_78",
+    "page": 43,
+    "file": "figures/figure_78.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_79",
+    "page": 43,
+    "file": "figures/figure_79.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_80",
+    "page": 44,
+    "file": "figures/figure_80.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_81",
+    "page": 44,
+    "file": "figures/figure_81.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_82",
+    "page": 44,
+    "file": "figures/figure_82.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_83",
+    "page": 44,
+    "file": "figures/figure_83.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_84",
+    "page": 45,
+    "file": "figures/figure_84.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_85",
+    "page": 45,
+    "file": "figures/figure_85.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_86",
+    "page": 45,
+    "file": "figures/figure_86.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_87",
+    "page": 45,
+    "file": "figures/figure_87.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_88",
+    "page": 45,
+    "file": "figures/figure_88.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_89",
+    "page": 46,
+    "file": "figures/figure_89.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_90",
+    "page": 46,
+    "file": "figures/figure_90.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_91",
+    "page": 46,
+    "file": "figures/figure_91.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_92",
+    "page": 46,
+    "file": "figures/figure_92.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_93",
+    "page": 46,
+    "file": "figures/figure_93.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_94",
+    "page": 47,
+    "file": "figures/figure_94.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_95",
+    "page": 47,
+    "file": "figures/figure_95.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_96",
+    "page": 47,
+    "file": "figures/figure_96.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_97",
+    "page": 47,
+    "file": "figures/figure_97.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_98",
+    "page": 47,
+    "file": "figures/figure_98.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_99",
+    "page": 48,
+    "file": "figures/figure_99.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_100",
+    "page": 48,
+    "file": "figures/figure_100.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_101",
+    "page": 48,
+    "file": "figures/figure_101.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_102",
+    "page": 48,
+    "file": "figures/figure_102.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_103",
+    "page": 48,
+    "file": "figures/figure_103.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_104",
+    "page": 49,
+    "file": "figures/figure_104.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_105",
+    "page": 49,
+    "file": "figures/figure_105.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_106",
+    "page": 49,
+    "file": "figures/figure_106.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_107",
+    "page": 49,
+    "file": "figures/figure_107.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_108",
+    "page": 49,
+    "file": "figures/figure_108.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_109",
+    "page": 49,
+    "file": "figures/figure_109.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_110",
+    "page": 50,
+    "file": "figures/figure_110.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_111",
+    "page": 50,
+    "file": "figures/figure_111.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_112",
+    "page": 51,
+    "file": "figures/figure_112.png",
+    "caption": "A female farmer chopping stylo grous female",
+    "description": ""
+  },
+  {
+    "id": "figure_113",
+    "page": 51,
+    "file": "figures/figure_113.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_114",
+    "page": 52,
+    "file": "figures/figure_114.png",
+    "caption": "Distillery Residues 5-10lit",
+    "description": ""
+  },
+  {
+    "id": "figure_115",
+    "page": 52,
+    "file": "figures/figure_115.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_116",
+    "page": 52,
+    "file": "figures/figure_116.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_117",
+    "page": 54,
+    "file": "figures/figure_117.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_118",
+    "page": 54,
+    "file": "figures/figure_118.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_119",
+    "page": 55,
+    "file": "figures/figure_119.png",
+    "caption": "Separate house for breeding boar/pregnant sow",
+    "description": ""
+  },
+  {
+    "id": "figure_120",
+    "page": 55,
+    "file": "figures/figure_120.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_121",
+    "page": 55,
+    "file": "figures/figure_121.png",
+    "caption": "Provision for farrowing pan",
+    "description": ""
+  },
+  {
+    "id": "figure_122",
+    "page": 55,
+    "file": "figures/figure_122.png",
+    "caption": "Separate house for gilt and dry sows",
+    "description": ""
+  },
+  {
+    "id": "figure_123",
+    "page": 55,
+    "file": "figures/figure_123.png",
+    "caption": "Provision of piglet nest/ box",
+    "description": ""
+  },
+  {
+    "id": "figure_124",
+    "page": 55,
+    "file": "figures/figure_124.png",
+    "caption": "Heating and cooling arrangement",
+    "description": ""
+  },
+  {
+    "id": "figure_125",
+    "page": 56,
+    "file": "figures/figure_125.png",
+    "caption": "Suitable size of drinkers",
+    "description": ""
+  },
+  {
+    "id": "figure_126",
+    "page": 56,
+    "file": "figures/figure_126.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_127",
+    "page": 56,
+    "file": "figures/figure_127.png",
+    "caption": "Suitable floor space",
+    "description": ""
+  },
+  {
+    "id": "figure_128",
+    "page": 56,
+    "file": "figures/figure_128.png",
+    "caption": "Suitable size of feed trough",
+    "description": ""
+  },
+  {
+    "id": "figure_129",
+    "page": 56,
+    "file": "figures/figure_129.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_130",
+    "page": 56,
+    "file": "figures/figure_130.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_131",
+    "page": 56,
+    "file": "figures/figure_131.png",
+    "caption": "Sufficient space for exercise",
+    "description": ""
+  },
+  {
+    "id": "figure_132",
+    "page": 56,
+    "file": "figures/figure_132.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_133",
+    "page": 56,
+    "file": "figures/figure_133.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_134",
+    "page": 56,
+    "file": "figures/figure_134.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_135",
+    "page": 56,
+    "file": "figures/figure_135.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_136",
+    "page": 56,
+    "file": "figures/figure_136.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_137",
+    "page": 56,
+    "file": "figures/figure_137.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_138",
+    "page": 57,
+    "file": "figures/figure_138.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_139",
+    "page": 57,
+    "file": "figures/figure_139.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_140",
+    "page": 57,
+    "file": "figures/figure_140.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_141",
+    "page": 57,
+    "file": "figures/figure_141.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_142",
+    "page": 57,
+    "file": "figures/figure_142.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_143",
+    "page": 57,
+    "file": "figures/figure_143.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_144",
+    "page": 57,
+    "file": "figures/figure_144.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_145",
+    "page": 57,
+    "file": "figures/figure_145.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_146",
+    "page": 57,
+    "file": "figures/figure_146.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_147",
+    "page": 57,
+    "file": "figures/figure_147.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_148",
+    "page": 58,
+    "file": "figures/figure_148.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_149",
+    "page": 59,
+    "file": "figures/figure_149.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_150",
+    "page": 59,
+    "file": "figures/figure_150.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_151",
+    "page": 59,
+    "file": "figures/figure_151.png",
+    "caption": "Lactating sows Per sow 4 - 6 sqm",
+    "description": ""
+  },
+  {
+    "id": "figure_152",
+    "page": 59,
+    "file": "figures/figure_152.png",
+    "caption": "Weaner piglets Per piglet 0.3 - 0.5 sqm",
+    "description": ""
+  },
+  {
+    "id": "figure_153",
+    "page": 60,
+    "file": "figures/figure_153.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_154",
+    "page": 60,
+    "file": "figures/figure_154.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_155",
+    "page": 61,
+    "file": "figures/figure_155.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_156",
+    "page": 63,
+    "file": "figures/figure_156.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_157",
+    "page": 64,
+    "file": "figures/figure_157.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_158",
+    "page": 64,
+    "file": "figures/figure_158.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_159",
+    "page": 65,
+    "file": "figures/figure_159.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_160",
+    "page": 65,
+    "file": "figures/figure_160.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_161",
+    "page": 66,
+    "file": "figures/figure_161.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_162",
+    "page": 66,
+    "file": "figures/figure_162.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_163",
+    "page": 66,
+    "file": "figures/figure_163.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_164",
+    "page": 67,
+    "file": "figures/figure_164.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_165",
+    "page": 67,
+    "file": "figures/figure_165.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_166",
+    "page": 68,
+    "file": "figures/figure_166.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_167",
+    "page": 68,
+    "file": "figures/figure_167.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_168",
+    "page": 72,
+    "file": "figures/figure_168.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_169",
+    "page": 72,
+    "file": "figures/figure_169.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_170",
+    "page": 73,
+    "file": "figures/figure_170.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_171",
+    "page": 78,
+    "file": "figures/figure_171.png",
+    "caption": "Bleeding from nose caused by atrophic",
+    "description": ""
+  },
+  {
+    "id": "figure_172",
+    "page": 79,
+    "file": "figures/figure_172.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_173",
+    "page": 79,
+    "file": "figures/figure_173.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_174",
+    "page": 80,
+    "file": "figures/figure_174.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_175",
+    "page": 81,
+    "file": "figures/figure_175.png",
+    "caption": "Lesion; on foot",
+    "description": ""
+  },
+  {
+    "id": "figure_176",
+    "page": 81,
+    "file": "figures/figure_176.png",
+    "caption": "on tongue",
+    "description": ""
+  },
+  {
+    "id": "figure_177",
+    "page": 81,
+    "file": "figures/figure_177.png",
+    "caption": "on teats",
+    "description": ""
+  },
+  {
+    "id": "figure_178",
+    "page": 82,
+    "file": "figures/figure_178.png",
+    "caption": "A pig with swine fever symptoms Bluish-purple color and bleeding under the skin",
+    "description": ""
+  }
+]

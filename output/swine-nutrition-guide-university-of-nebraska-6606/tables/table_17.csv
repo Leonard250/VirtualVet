@@ -1,0 +1,42 @@
+0,1,2,3,4,5,6,7
+"Type of diet Body wt, lb",Developing gilt 230 lb to flushing,Gestation,Lactation,Lactation,Lactation,lb,Breeding Boar
+21-day litter weight,,,< 120 lb,< 120 lb,> 120,> 120,
+"Expected feed intake, lb/day",c 6.0 d,4.0 d,10.5,12.0,12.0,14.0,5.5 d
+"Lysine, total",- - - - - - - - - .70,- - - - - - - - - - - .55,- - - - - - - - - - - .90,- - - % of Diet .85,- - - - - - - - - - 1.05,- - - - - - - - - - - 1.00,- - - - - - - - - .70
+"Lysine, digestible",.54,.42,.73,.69,.87,.82,.54
+Tryptophan,.13,.10,.16,.15,.19,.18,.13
+Threonine,.48,.45,.58,.55,.67,.64,.57
+Methionine,.18,.14,.23,.21,.26,.25,.18
+Methionine+cystine,.41,.37,.43,.41,.51,.48,.47
+Calcium,.75,.90,.90,.90,.90,.90,.75
+Phosphorus. total,.65,.75,.75,.75,.75,.75,.65
+"Phosphorus, available",.40,.49,.49,.49,.49,.49,.40
+"Lysine, total",- - - - - - - - - - 19.1,- - - - - - - - - - 10.0,- - - - - - - 43.0,Calculated Daily 46.5,"Intake, g - - - - - - 57.4",- - - - - - - - - - - 63.5,- - - - - - - - - - 17.5
+"Lysine, digestible",14.7,7.7,34.8,37.6,47.1,52.1,13.4
+Tryptophan,3.4,1.9,7.7,8.4,10.3,11.4,3.3
+Threonine,13.0,8.1,27.5,29.8,36.7,40.6,14.2
+Methionine,5.0,2.6,10.8,11.6,14.4,15.9,4.6
+Methionine+cystine,11.1,6.7,20.6,22.3,27.6,30.5,11.7
+Calcium,20.4,16.3,42.9,49.0,49.0,57.2,18.7
+"Phosphorus, total",17.7,13.5,35.6,41.0,41.0,47.5,16.2
+"Phosphorus, available",11.0,8.9,23.5,26.5,26.5,31.0,10.0
+Minerals,- - - - - - - - - - -,- - - - - - - - - -,- - - - - - - - - - -,- Additions -,- - - - - - - - - - -,- - - - - - - - - - -,- - - - - - - - - -
+"Salt, %",.4 to .6,.4 to .6,.4 to .6,.4 to .6,.4 to .6,.4 to .6,.4 to .6
+"Copper, ppm",5 to 15,5 to 15,5 to 15,5 to 15,5 to 15,5 to 15,5 to 15
+"Iodine, ppm",.15 to .5,.15 to .5,.15 to .5,.15 to .5,.15 to .5,.15 to .5,.15 to .5
+"Iron, ppm",80 to 150,80 to 150,80 to 150,80 to 150,80 to 150,80 to 150,80 to 150
+"Manganese, ppm",20 to 40,20 to 40,20 to 40,20 to 40,20 to 40,20 to 40,20 to 40
+"Selenium, ppm e",.3,.3,.3,.3,.3,.3,.3
+"Zinc, ppm",80 to 150,80 to 150,80 to 150,80 to 150,80 to 150,80 to 150,80 to 150
+Vitamins,,,,,,,
+"Vitamin A, IU/lb",2000 to 5000,2000 to 5000,2000 to 5000,2000 to 5000,2000 to 5000,2000 to 5000,2000 to 5000
+"Vitamin D 3 , IU/lb",90 to 500,90 to 500,90 to 500,90 to 500,90 to 500,90 to 500,90 to 500
+"Vitamin E, IU/lb",20 to 40,20 to 40,20 to 40,20 to 40,20 to 40,20 to 40,20 to 40
+"Vitamin K, mg/lb f",1 to 3,1 to 3,1 to 3,1 to 3,1 to 3,1 to 3,1 to 3
+"Riboflavin, mg/lb",2 to 10,2 to 10,2 to 10,2 to 10,2 to 10,2 to 10,2 to 10
+"Niacin, mg/lb",5 to 50,5 to 50,5 to 50,5 to 50,5 to 50,5 to 50,5 to 50
+"Pantothenic acid, mg/lb",6 to 25,6 to 25,6 to 25,6 to 25,6 to 25,6 to 25,6 to 25
+"Choline, mg/lb",250 to 500,250 to 500,250 to 500,250 to 500,250 to 500,250 to 500,0 to 500
+"Biotin, mg/lb",0 to .2,0 to .2,0 to .2,0 to .2,0 to .2,0 to .2,0 to .2
+"Vitamin B 12 , mg/lb",.007 to .02,.007 to .02,.007 .02,.02,,.007 to .02,.007 to .02
+"Folic acid, mg/lb",.6 to 1.8,.6 to 1.8,to .6 to 1.8,.007 to .6 to 1.8,.007 to .02 .6 to 1.8,.6 to 1.8,.6 to 1.8

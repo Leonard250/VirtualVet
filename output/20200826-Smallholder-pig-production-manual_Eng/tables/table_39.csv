@@ -1,0 +1,16 @@
+0,1
+Date,(Date animal found dead)
+Identification and age of the animal.,(Litter number/birth date/birth week)
+Location of the animal.,"(Shed/pen number, position in pen)"
+Weight of the animal.,(Approximate weight)
+Body condition.,"(Thin, fat, bloated, normal)"
+Previous health problems.,(Clinical signs observed)
+Period of ill-health.,(Date animal first noted as sick/off-feed)
+Medication history.,
+a) Treatments (injections/dosing),"(Medicine - name, amount/volume, date)"
+b) In-feed and water medication.,"(Medicine - name, amount in water/feed, date)"
+Health of mates.,(Deaths and sick animals in same pen/paddock)
+Health of same age group.,(Deaths and sick animals in similar age group)
+Estimated time dead.,"(Time of death/ found dead, time of post-mortem)"
+Vaccination status.,(Vaccinations - type and date)
+Reproduction status (females).,(Date weaned/ mated/ birthed)

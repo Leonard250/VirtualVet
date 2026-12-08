@@ -1,0 +1,856 @@
+[
+  {
+    "id": "figure_01",
+    "page": 1,
+    "file": "figures/figure_01.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_02",
+    "page": 1,
+    "file": "figures/figure_02.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_03",
+    "page": 1,
+    "file": "figures/figure_03.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_04",
+    "page": 1,
+    "file": "figures/figure_04.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_05",
+    "page": 2,
+    "file": "figures/figure_05.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_06",
+    "page": 3,
+    "file": "figures/figure_06.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_07",
+    "page": 6,
+    "file": "figures/figure_07.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_08",
+    "page": 7,
+    "file": "figures/figure_08.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_09",
+    "page": 14,
+    "file": "figures/figure_09.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_10",
+    "page": 18,
+    "file": "figures/figure_10.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_11",
+    "page": 19,
+    "file": "figures/figure_11.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_12",
+    "page": 25,
+    "file": "figures/figure_12.png",
+    "caption": "Figure 2.1: Determining the direction of the sun",
+    "description": ""
+  },
+  {
+    "id": "figure_13",
+    "page": 25,
+    "file": "figures/figure_13.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_14",
+    "page": 26,
+    "file": "figures/figure_14.png",
+    "caption": "Figure 2.3: Pig house with concreate and block foundation",
+    "description": ""
+  },
+  {
+    "id": "figure_15",
+    "page": 27,
+    "file": "figures/figure_15.png",
+    "caption": "Figure 2.4: Pig in a fenced free-range system",
+    "description": ""
+  },
+  {
+    "id": "figure_16",
+    "page": 28,
+    "file": "figures/figure_16.png",
+    "caption": "Figure 2.5: Construction of a pig house with wooden boards",
+    "description": ""
+  },
+  {
+    "id": "figure_17",
+    "page": 29,
+    "file": "figures/figure_17.png",
+    "caption": "Figure 2.6: Construction of a pig house with small-size timber logs",
+    "description": ""
+  },
+  {
+    "id": "figure_18",
+    "page": 30,
+    "file": "figures/figure_18.png",
+    "caption": "Figure 2.7: The IMO System of flooring pig house",
+    "description": ""
+  },
+  {
+    "id": "figure_19",
+    "page": 31,
+    "file": "figures/figure_19.png",
+    "caption": "Figure 2.8: Rectangular concrete feeding bowl",
+    "description": ""
+  },
+  {
+    "id": "figure_20",
+    "page": 32,
+    "file": "figures/figure_20.png",
+    "caption": "Figure 2.9: Plastic manual feeder",
+    "description": ""
+  },
+  {
+    "id": "figure_21",
+    "page": 33,
+    "file": "figures/figure_21.png",
+    "caption": "Figure 2.10: Manual stainless steel pig feeder",
+    "description": ""
+  },
+  {
+    "id": "figure_22",
+    "page": 34,
+    "file": "figures/figure_22.png",
+    "caption": "Figure 2.11: Automatic pig feeder",
+    "description": ""
+  },
+  {
+    "id": "figure_23",
+    "page": 36,
+    "file": "figures/figure_23.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_24",
+    "page": 36,
+    "file": "figures/figure_24.png",
+    "caption": "Figure 2.12b: Nipples attached plastic drums",
+    "description": ""
+  },
+  {
+    "id": "figure_25",
+    "page": 36,
+    "file": "figures/figure_25.png",
+    "caption": "Figure 2.12a: Pigs drinking from nipples",
+    "description": ""
+  },
+  {
+    "id": "figure_26",
+    "page": 37,
+    "file": "figures/figure_26.png",
+    "caption": "Figure 2.13: Watering trough (Half barrel)",
+    "description": ""
+  },
+  {
+    "id": "figure_27",
+    "page": 38,
+    "file": "figures/figure_27.png",
+    "caption": "Figure 2.14: Dugout ponds for pigs",
+    "description": ""
+  },
+  {
+    "id": "figure_28",
+    "page": 39,
+    "file": "figures/figure_28.png",
+    "caption": "Figure 2.15: Bowl drinker",
+    "description": ""
+  },
+  {
+    "id": "figure_29",
+    "page": 40,
+    "file": "figures/figure_29.png",
+    "caption": "Figure 2.16: Bucket or pan watering",
+    "description": ""
+  },
+  {
+    "id": "figure_30",
+    "page": 41,
+    "file": "figures/figure_30.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_31",
+    "page": 43,
+    "file": "figures/figure_31.png",
+    "caption": "Figure 3.1: Good body conformation",
+    "description": ""
+  },
+  {
+    "id": "figure_32",
+    "page": 44,
+    "file": "figures/figure_32.png",
+    "caption": "Yorkshire (Large White) Boar",
+    "description": ""
+  },
+  {
+    "id": "figure_33",
+    "page": 44,
+    "file": "figures/figure_33.png",
+    "caption": "Yorkshire (Large White) Sow",
+    "description": ""
+  },
+  {
+    "id": "figure_34",
+    "page": 44,
+    "file": "figures/figure_34.png",
+    "caption": "Duroc Boar",
+    "description": ""
+  },
+  {
+    "id": "figure_35",
+    "page": 44,
+    "file": "figures/figure_35.png",
+    "caption": "Duroc Sow",
+    "description": ""
+  },
+  {
+    "id": "figure_36",
+    "page": 45,
+    "file": "figures/figure_36.png",
+    "caption": "Landrace Boar",
+    "description": ""
+  },
+  {
+    "id": "figure_37",
+    "page": 45,
+    "file": "figures/figure_37.png",
+    "caption": "Landrace Sow",
+    "description": ""
+  },
+  {
+    "id": "figure_38",
+    "page": 45,
+    "file": "figures/figure_38.png",
+    "caption": "Berkshire Boar",
+    "description": ""
+  },
+  {
+    "id": "figure_39",
+    "page": 45,
+    "file": "figures/figure_39.png",
+    "caption": "Berkshire Sow",
+    "description": ""
+  },
+  {
+    "id": "figure_40",
+    "page": 46,
+    "file": "figures/figure_40.png",
+    "caption": "Hampshire Boar",
+    "description": ""
+  },
+  {
+    "id": "figure_41",
+    "page": 46,
+    "file": "figures/figure_41.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_42",
+    "page": 46,
+    "file": "figures/figure_42.png",
+    "caption": "Tamworth Boar",
+    "description": ""
+  },
+  {
+    "id": "figure_43",
+    "page": 46,
+    "file": "figures/figure_43.png",
+    "caption": "Tamworth Sow",
+    "description": ""
+  },
+  {
+    "id": "figure_44",
+    "page": 47,
+    "file": "figures/figure_44.png",
+    "caption": "Pietrain Boar",
+    "description": ""
+  },
+  {
+    "id": "figure_45",
+    "page": 47,
+    "file": "figures/figure_45.png",
+    "caption": "Pietrain Sow",
+    "description": ""
+  },
+  {
+    "id": "figure_46",
+    "page": 47,
+    "file": "figures/figure_46.png",
+    "caption": "Large Black Boar",
+    "description": ""
+  },
+  {
+    "id": "figure_47",
+    "page": 47,
+    "file": "figures/figure_47.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_48",
+    "page": 48,
+    "file": "figures/figure_48.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_49",
+    "page": 49,
+    "file": "figures/figure_49.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_50",
+    "page": 52,
+    "file": "figures/figure_50.png",
+    "caption": "Figure 4.1: vertical feed mixers",
+    "description": ""
+  },
+  {
+    "id": "figure_51",
+    "page": 56,
+    "file": "figures/figure_51.png",
+    "caption": "Figure 4.2: Feed store in bags on pallets",
+    "description": ""
+  },
+  {
+    "id": "figure_52",
+    "page": 57,
+    "file": "figures/figure_52.png",
+    "caption": "Figure 4.3: Feeding your pigs using marked bucket",
+    "description": ""
+  },
+  {
+    "id": "figure_53",
+    "page": 60,
+    "file": "figures/figure_53.png",
+    "caption": "Figure 4.4: Cactus Plant",
+    "description": ""
+  },
+  {
+    "id": "figure_54",
+    "page": 60,
+    "file": "figures/figure_54.png",
+    "caption": "Figure 4.5: Napier grass",
+    "description": ""
+  },
+  {
+    "id": "figure_55",
+    "page": 61,
+    "file": "figures/figure_55.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_56",
+    "page": 64,
+    "file": "figures/figure_56.png",
+    "caption": "Figure 5.1 Pig Boards",
+    "description": ""
+  },
+  {
+    "id": "figure_57",
+    "page": 64,
+    "file": "figures/figure_57.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_58",
+    "page": 65,
+    "file": "figures/figure_58.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_59",
+    "page": 65,
+    "file": "figures/figure_59.png",
+    "caption": "Figure 5.3: Piglet Tooth Nipper or Cutter",
+    "description": ""
+  },
+  {
+    "id": "figure_60",
+    "page": 65,
+    "file": "figures/figure_60.png",
+    "caption": "Figure 5.4: Crates or Trailers.",
+    "description": ""
+  },
+  {
+    "id": "figure_61",
+    "page": 65,
+    "file": "figures/figure_61.png",
+    "caption": "Figure 5.5: wheelbarrow",
+    "description": ""
+  },
+  {
+    "id": "figure_62",
+    "page": 65,
+    "file": "figures/figure_62.png",
+    "caption": "Figure 5.7: Pig Tags",
+    "description": ""
+  },
+  {
+    "id": "figure_63",
+    "page": 65,
+    "file": "figures/figure_63.png",
+    "caption": "Figure 5.6: Syringe and Needle",
+    "description": ""
+  },
+  {
+    "id": "figure_64",
+    "page": 66,
+    "file": "figures/figure_64.png",
+    "caption": "Figure 5.9 Typical Farm Hand in Cleaning mode",
+    "description": ""
+  },
+  {
+    "id": "figure_65",
+    "page": 66,
+    "file": "figures/figure_65.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_66",
+    "page": 72,
+    "file": "figures/figure_66.png",
+    "caption": "Figure 6.1: Boar mating with a sow",
+    "description": ""
+  },
+  {
+    "id": "figure_67",
+    "page": 73,
+    "file": "figures/figure_67.png",
+    "caption": "Figure 6.2: Semen manually introduced into the sow's reproductive tract",
+    "description": ""
+  },
+  {
+    "id": "figure_68",
+    "page": 74,
+    "file": "figures/figure_68.png",
+    "caption": "Figure 6.3: Pig production cycle (Source:(The Meaty Matters 2010) )",
+    "description": ""
+  },
+  {
+    "id": "figure_69",
+    "page": 75,
+    "file": "figures/figure_69.png",
+    "caption": "Figure 6.4: Mammary glands and breast dropped lower",
+    "description": ""
+  },
+  {
+    "id": "figure_70",
+    "page": 77,
+    "file": "figures/figure_70.png",
+    "caption": "Figure 6.5: Guard rails",
+    "description": ""
+  },
+  {
+    "id": "figure_71",
+    "page": 77,
+    "file": "figures/figure_71.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_72",
+    "page": 78,
+    "file": "figures/figure_72.png",
+    "caption": "Figure 6.7: Bedding to keep piglets warm",
+    "description": ""
+  },
+  {
+    "id": "figure_73",
+    "page": 79,
+    "file": "figures/figure_73.png",
+    "caption": "Figure 6.8: site 1 for iron injection",
+    "description": ""
+  },
+  {
+    "id": "figure_74",
+    "page": 80,
+    "file": "figures/figure_74.png",
+    "caption": "Figure 6.9a: Nipple teeth removal",
+    "description": ""
+  },
+  {
+    "id": "figure_75",
+    "page": 81,
+    "file": "figures/figure_75.png",
+    "caption": "Figure 6.9b: Piglet tail docked",
+    "description": ""
+  },
+  {
+    "id": "figure_76",
+    "page": 81,
+    "file": "figures/figure_76.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_77",
+    "page": 82,
+    "file": "figures/figure_77.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_78",
+    "page": 83,
+    "file": "figures/figure_78.png",
+    "caption": "Figure 6.11: The universal ear notching system (Source: (Park County Fair 2024))",
+    "description": ""
+  },
+  {
+    "id": "figure_79",
+    "page": 86,
+    "file": "figures/figure_79.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_80",
+    "page": 87,
+    "file": "figures/figure_80.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_81",
+    "page": 92,
+    "file": "figures/figure_81.png",
+    "caption": "Figure 7.1: Electrical stunning",
+    "description": ""
+  },
+  {
+    "id": "figure_82",
+    "page": 92,
+    "file": "figures/figure_82.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_83",
+    "page": 92,
+    "file": "figures/figure_83.png",
+    "caption": "Figure 7.3: cutting arteries in the neck",
+    "description": ""
+  },
+  {
+    "id": "figure_84",
+    "page": 93,
+    "file": "figures/figure_84.png",
+    "caption": "Figure 7.4: Pig dehaired by a dehairing machine",
+    "description": ""
+  },
+  {
+    "id": "figure_85",
+    "page": 94,
+    "file": "figures/figure_85.png",
+    "caption": "Figure 7.5: Dehairing process using gas touch",
+    "description": ""
+  },
+  {
+    "id": "figure_86",
+    "page": 95,
+    "file": "figures/figure_86.png",
+    "caption": "Figure 7.6: cutting into specific portions",
+    "description": ""
+  },
+  {
+    "id": "figure_87",
+    "page": 96,
+    "file": "figures/figure_87.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_88",
+    "page": 97,
+    "file": "figures/figure_88.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_89",
+    "page": 99,
+    "file": "figures/figure_89.png",
+    "caption": "Figure 8.1: Local smoking chamber",
+    "description": ""
+  },
+  {
+    "id": "figure_90",
+    "page": 100,
+    "file": "figures/figure_90.png",
+    "caption": "Figure 8.2: Casing fresh sausages",
+    "description": ""
+  },
+  {
+    "id": "figure_91",
+    "page": 100,
+    "file": "figures/figure_91.png",
+    "caption": "Figure 8.4: Mortadella",
+    "description": ""
+  },
+  {
+    "id": "figure_92",
+    "page": 101,
+    "file": "figures/figure_92.png",
+    "caption": "Figure 8.3: White sausages",
+    "description": ""
+  },
+  {
+    "id": "figure_93",
+    "page": 101,
+    "file": "figures/figure_93.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_94",
+    "page": 101,
+    "file": "figures/figure_94.png",
+    "caption": "Figure 8.6: Sliced mortadella",
+    "description": ""
+  },
+  {
+    "id": "figure_95",
+    "page": 101,
+    "file": "figures/figure_95.png",
+    "caption": "Figure 8.7: 20kg capacity Cutter",
+    "description": ""
+  },
+  {
+    "id": "figure_96",
+    "page": 103,
+    "file": "figures/figure_96.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_97",
+    "page": 104,
+    "file": "figures/figure_97.png",
+    "caption": "Figure 8.9: vacuum sealer",
+    "description": ""
+  },
+  {
+    "id": "figure_98",
+    "page": 104,
+    "file": "figures/figure_98.png",
+    "caption": "Figure 8.10: Vacuum-sealed pork chops",
+    "description": ""
+  },
+  {
+    "id": "figure_99",
+    "page": 105,
+    "file": "figures/figure_99.png",
+    "caption": "Figure 8.11: Pork Kebabs",
+    "description": ""
+  },
+  {
+    "id": "figure_100",
+    "page": 106,
+    "file": "figures/figure_100.png",
+    "caption": "Figure 8.12: Mincing pork meat",
+    "description": ""
+  },
+  {
+    "id": "figure_101",
+    "page": 106,
+    "file": "figures/figure_101.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_102",
+    "page": 113,
+    "file": "figures/figure_102.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_103",
+    "page": 121,
+    "file": "figures/figure_103.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_104",
+    "page": 139,
+    "file": "figures/figure_104.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_105",
+    "page": 142,
+    "file": "figures/figure_105.png",
+    "caption": "Cutter",
+    "description": ""
+  },
+  {
+    "id": "figure_106",
+    "page": 142,
+    "file": "figures/figure_106.png",
+    "caption": "Mincer",
+    "description": ""
+  },
+  {
+    "id": "figure_107",
+    "page": 143,
+    "file": "figures/figure_107.png",
+    "caption": "Boiler",
+    "description": ""
+  },
+  {
+    "id": "figure_108",
+    "page": 143,
+    "file": "figures/figure_108.png",
+    "caption": "Aluminium Pan",
+    "description": ""
+  },
+  {
+    "id": "figure_109",
+    "page": 144,
+    "file": "figures/figure_109.png",
+    "caption": "Filler",
+    "description": ""
+  },
+  {
+    "id": "figure_110",
+    "page": 144,
+    "file": "figures/figure_110.png",
+    "caption": "Stainless Steel Table",
+    "description": ""
+  },
+  {
+    "id": "figure_111",
+    "page": 145,
+    "file": "figures/figure_111.png",
+    "caption": "Pork Skinning Machine",
+    "description": ""
+  },
+  {
+    "id": "figure_112",
+    "page": 145,
+    "file": "figures/figure_112.png",
+    "caption": "Slicer",
+    "description": ""
+  },
+  {
+    "id": "figure_113",
+    "page": 146,
+    "file": "figures/figure_113.png",
+    "caption": "Scale",
+    "description": ""
+  },
+  {
+    "id": "figure_114",
+    "page": 146,
+    "file": "figures/figure_114.png",
+    "caption": "Electric Knife Sharpeners",
+    "description": ""
+  },
+  {
+    "id": "figure_115",
+    "page": 147,
+    "file": "figures/figure_115.png",
+    "caption": "Butcher's Apron.",
+    "description": ""
+  },
+  {
+    "id": "figure_116",
+    "page": 147,
+    "file": "figures/figure_116.png",
+    "caption": "Shelve containing Spices use in Pork Processing",
+    "description": ""
+  },
+  {
+    "id": "figure_117",
+    "page": 150,
+    "file": "figures/figure_117.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_118",
+    "page": 151,
+    "file": "figures/figure_118.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_119",
+    "page": 152,
+    "file": "figures/figure_119.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_120",
+    "page": 152,
+    "file": "figures/figure_120.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_121",
+    "page": 152,
+    "file": "figures/figure_121.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_122",
+    "page": 153,
+    "file": "figures/figure_122.png",
+    "caption": "",
+    "description": ""
+  }
+]

@@ -1,0 +1,303 @@
+[
+  {
+    "id": "figure_01",
+    "page": 1,
+    "file": "figures/figure_01.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_02",
+    "page": 1,
+    "file": "figures/figure_02.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_03",
+    "page": 5,
+    "file": "figures/figure_03.png",
+    "caption": "Photo credit: open source.",
+    "description": ""
+  },
+  {
+    "id": "figure_04",
+    "page": 6,
+    "file": "figures/figure_04.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_05",
+    "page": 6,
+    "file": "figures/figure_05.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_06",
+    "page": 7,
+    "file": "figures/figure_06.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_07",
+    "page": 7,
+    "file": "figures/figure_07.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_08",
+    "page": 7,
+    "file": "figures/figure_08.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_09",
+    "page": 7,
+    "file": "figures/figure_09.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_10",
+    "page": 9,
+    "file": "figures/figure_10.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_11",
+    "page": 19,
+    "file": "figures/figure_11.png",
+    "caption": "Photo credit: open source.",
+    "description": ""
+  },
+  {
+    "id": "figure_12",
+    "page": 26,
+    "file": "figures/figure_12.png",
+    "caption": "Photo credit: open source.",
+    "description": ""
+  },
+  {
+    "id": "figure_13",
+    "page": 29,
+    "file": "figures/figure_13.png",
+    "caption": "Aborted fetuses; those on the left are mummified. Photo credit: Steve Henry.",
+    "description": ""
+  },
+  {
+    "id": "figure_14",
+    "page": 40,
+    "file": "figures/figure_14.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_15",
+    "page": 41,
+    "file": "figures/figure_15.png",
+    "caption": "Lung with light pink normal areas and dark red, firm area with pneumonia. Photo credit: Steve Henry.",
+    "description": ""
+  },
+  {
+    "id": "figure_16",
+    "page": 43,
+    "file": "figures/figure_16.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_17",
+    "page": 46,
+    "file": "figures/figure_17.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_18",
+    "page": 48,
+    "file": "figures/figure_18.png",
+    "caption": "Pigs with chronic diarrhea are slab-sided and wasted compared with pen-mates. Photo credit: Steve Henry.",
+    "description": ""
+  },
+  {
+    "id": "figure_19",
+    "page": 49,
+    "file": "figures/figure_19.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_20",
+    "page": 51,
+    "file": "figures/figure_20.png",
+    "caption": "The lung affected with chronic pneumonia is reddened and enlarged due to inflammation, with exudate on the surface. Photo credit: Frank Marshall.",
+    "description": ""
+  },
+  {
+    "id": "figure_21",
+    "page": 52,
+    "file": "figures/figure_21.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_22",
+    "page": 54,
+    "file": "figures/figure_22.png",
+    "caption": "Erysipelas with classic diamond-shaped raised, red skin blotches. Photo credit: Steve Henry.",
+    "description": ""
+  },
+  {
+    "id": "figure_23",
+    "page": 55,
+    "file": "figures/figure_23.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_24",
+    "page": 58,
+    "file": "figures/figure_24.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_25",
+    "page": 59,
+    "file": "figures/figure_25.png",
+    "caption": "Internal organs coated with yellow exudate and fluid in the body cavities typical of Glässers disease. Photo credit: Steve Henry.",
+    "description": ""
+  },
+  {
+    "id": "figure_26",
+    "page": 61,
+    "file": "figures/figure_26.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_27",
+    "page": 63,
+    "file": "figures/figure_27.png",
+    "caption": "Large umbilical hernia formed at the navel opening that did not close completely at birth. Photo credit: Steve Henry.",
+    "description": ""
+  },
+  {
+    "id": "figure_28",
+    "page": 63,
+    "file": "figures/figure_28.png",
+    "caption": "Inguinal hernia with an expanded pouch of skin on one side of the scrotum in a castrated piglet. Photo credit: Steve Henry.",
+    "description": ""
+  },
+  {
+    "id": "figure_29",
+    "page": 64,
+    "file": "figures/figure_29.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_30",
+    "page": 66,
+    "file": "figures/figure_30.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_31",
+    "page": 67,
+    "file": "figures/figure_31.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_32",
+    "page": 69,
+    "file": "figures/figure_32.png",
+    "caption": "Severely swollen knee joint causing lameness. Photo credit: Steve Henry.",
+    "description": ""
+  },
+  {
+    "id": "figure_33",
+    "page": 70,
+    "file": "figures/figure_33.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_34",
+    "page": 72,
+    "file": "figures/figure_34.png",
+    "caption": "Piglets with diarrhea have feces on their hind-end and are dehydrated and gaunt. Photo credit: Steve Henry.",
+    "description": ""
+  },
+  {
+    "id": "figure_35",
+    "page": 73,
+    "file": "figures/figure_35.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_36",
+    "page": 76,
+    "file": "figures/figure_36.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_37",
+    "page": 77,
+    "file": "figures/figure_37.png",
+    "caption": "Prolapsed rectum extending from the anus below the tail. Photo credit: Steve Henry.",
+    "description": ""
+  },
+  {
+    "id": "figure_38",
+    "page": 78,
+    "file": "figures/figure_38.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_39",
+    "page": 80,
+    "file": "figures/figure_39.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_40",
+    "page": 82,
+    "file": "figures/figure_40.png",
+    "caption": "Tail biting that varies from partly healed scabs on tails to complete loss of the tail and surrounding tissue. Photo credit: Steve Henry.",
+    "description": ""
+  },
+  {
+    "id": "figure_41",
+    "page": 84,
+    "file": "figures/figure_41.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_42",
+    "page": 88,
+    "file": "figures/figure_42.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_43",
+    "page": 88,
+    "file": "figures/figure_43.png",
+    "caption": "",
+    "description": ""
+  }
+]

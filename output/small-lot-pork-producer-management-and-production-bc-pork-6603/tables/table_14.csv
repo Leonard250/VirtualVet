@@ -1,0 +1,7 @@
+ANIMAL TYPE,FEED TYPE,DAYS OF AGE,DAYS ON FEED,APPROXIMATE DAILY FEEDING LEVELS.lb/hd/day,APPROXIMATE DAILY FEEDING LEVELS.kg/hd/day
+Pre/Post Weaning,Nursery/Starter,21-45,25,3.0-4.0 lb,1.4-1.8 kg
+Feeders,Grower,45-75,30,4.0-5.7 lb,1.8-2.6 kg
+Finishing,Finisher,75-130,55,6.0-7.3 lb,2.7-3.3 kg
+Gestating sows,Gestation,-,290-300 days/year,5.0-8.0 lb,2.3-3.6 kg
+Lactating sows,Lactation,-,65-75 days/year,14.0-16.0 lb,6.4-7.3 kg
+Breeding Boars,Boar Diet,-,365 days/year,5.0-6.0 lb,2.3-2.7 kg

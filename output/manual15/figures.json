@@ -1,0 +1,261 @@
+[
+  {
+    "id": "figure_01",
+    "page": 1,
+    "file": "figures/figure_01.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_02",
+    "page": 1,
+    "file": "figures/figure_02.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_03",
+    "page": 2,
+    "file": "figures/figure_03.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_04",
+    "page": 2,
+    "file": "figures/figure_04.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_05",
+    "page": 4,
+    "file": "figures/figure_05.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_06",
+    "page": 4,
+    "file": "figures/figure_06.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_07",
+    "page": 4,
+    "file": "figures/figure_07.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_08",
+    "page": 4,
+    "file": "figures/figure_08.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_09",
+    "page": 9,
+    "file": "figures/figure_09.png",
+    "caption": "Figure 1. Trends (000) in the number of pigs in Uganda, 1991-2008.",
+    "description": ""
+  },
+  {
+    "id": "figure_10",
+    "page": 15,
+    "file": "figures/figure_10.png",
+    "caption": "Figure 2. Free-range piglets.",
+    "description": ""
+  },
+  {
+    "id": "figure_11",
+    "page": 15,
+    "file": "figures/figure_11.png",
+    "caption": "Figure 3. Leg injury due to a tight rope.",
+    "description": ""
+  },
+  {
+    "id": "figure_12",
+    "page": 16,
+    "file": "figures/figure_12.png",
+    "caption": "Figure 4. Tying the rope in chest area can greatly reduce leg injuries.",
+    "description": ""
+  },
+  {
+    "id": "figure_13",
+    "page": 16,
+    "file": "figures/figure_13.png",
+    "caption": "Figure 5. Bare floor pig house in Masaka.",
+    "description": ""
+  },
+  {
+    "id": "figure_14",
+    "page": 16,
+    "file": "figures/figure_14.png",
+    "caption": "Figure 6. Low-cost raised house.",
+    "description": ""
+  },
+  {
+    "id": "figure_15",
+    "page": 17,
+    "file": "figures/figure_15.png",
+    "caption": "Figure 7. Pig house with a concrete floor.",
+    "description": ""
+  },
+  {
+    "id": "figure_16",
+    "page": 17,
+    "file": "figures/figure_16.png",
+    "caption": "Figure 8. House made of timber walls and iron roof.",
+    "description": ""
+  },
+  {
+    "id": "figure_17",
+    "page": 21,
+    "file": "figures/figure_17.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_18",
+    "page": 21,
+    "file": "figures/figure_18.png",
+    "caption": "Figure 9. Floor space for pregnant sow.",
+    "description": ""
+  },
+  {
+    "id": "figure_19",
+    "page": 21,
+    "file": "figures/figure_19.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_20",
+    "page": 21,
+    "file": "figures/figure_20.png",
+    "caption": "Figure 10. Example of a growers unit in Masaka.",
+    "description": ""
+  },
+  {
+    "id": "figure_21",
+    "page": 22,
+    "file": "figures/figure_21.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_22",
+    "page": 22,
+    "file": "figures/figure_22.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_23",
+    "page": 22,
+    "file": "figures/figure_23.png",
+    "caption": "Figure 11. Three-dimensional view of a grower pen.",
+    "description": ""
+  },
+  {
+    "id": "figure_24",
+    "page": 22,
+    "file": "figures/figure_24.png",
+    "caption": "Figure 12. Low-cost raised pig house, commonly constructed using eucalyptus timber.",
+    "description": ""
+  },
+  {
+    "id": "figure_25",
+    "page": 23,
+    "file": "figures/figure_25.png",
+    "caption": "Figure 13. Floor set-up of hybrid three-pen unit made of concrete floor and timber walls.",
+    "description": ""
+  },
+  {
+    "id": "figure_26",
+    "page": 23,
+    "file": "figures/figure_26.png",
+    "caption": "Figure 14. Hybrid three-pen unit made of concrete floor and timber walls.",
+    "description": ""
+  },
+  {
+    "id": "figure_27",
+    "page": 26,
+    "file": "figures/figure_27.png",
+    "caption": "Step 1: Wash and wipe the scrotum with a disinfectant",
+    "description": ""
+  },
+  {
+    "id": "figure_28",
+    "page": 26,
+    "file": "figures/figure_28.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_29",
+    "page": 26,
+    "file": "figures/figure_29.png",
+    "caption": "Step 2: Press one testicle against the scrotal skin to tighten the skin over the testicle. Make a cut, large enough to allow the testicle to be pushed out. Uses a very sharp and clean knife for the operation",
+    "description": ""
+  },
+  {
+    "id": "figure_30",
+    "page": 26,
+    "file": "figures/figure_30.png",
+    "caption": "Step 3: Pull the testicle out, so that the attached cord is also pulled to the outside.",
+    "description": ""
+  },
+  {
+    "id": "figure_31",
+    "page": 26,
+    "file": "figures/figure_31.png",
+    "caption": "Step 4: Hold the exposed testicle with the left hand while the cord is twisted twice.",
+    "description": ""
+  },
+  {
+    "id": "figure_32",
+    "page": 26,
+    "file": "figures/figure_32.png",
+    "caption": "Step 5: Cut the cord attached to the testicle by scraping away with the edge of the knife. There is more bleeding if the cord is cut in one stroke or sweep of the blade.",
+    "description": ""
+  },
+  {
+    "id": "figure_33",
+    "page": 38,
+    "file": "figures/figure_33.png",
+    "caption": "Figure 16. Using the sow calendar to draw a feed chart of normal concentrate feed for pregnant sows.",
+    "description": ""
+  },
+  {
+    "id": "figure_34",
+    "page": 40,
+    "file": "figures/figure_34.png",
+    "caption": "Poster 4A Making biosecurity rules for pig farms",
+    "description": ""
+  },
+  {
+    "id": "figure_35",
+    "page": 41,
+    "file": "figures/figure_35.png",
+    "caption": "Figure 17. Home layout to prevent disease entry.",
+    "description": ""
+  },
+  {
+    "id": "figure_36",
+    "page": 46,
+    "file": "figures/figure_36.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_37",
+    "page": 46,
+    "file": "figures/figure_37.png",
+    "caption": "",
+    "description": ""
+  }
+]

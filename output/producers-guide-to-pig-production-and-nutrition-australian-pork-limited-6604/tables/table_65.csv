@@ -1,0 +1,5 @@
+Diet,On hand at start,+ Purchased or mixed,- Remaining at end,= Used
+Weaner,1,51,2,50
+Grower,1,80,1,80
+Finisher,2,97,3,96
+Total,4,228,6,226

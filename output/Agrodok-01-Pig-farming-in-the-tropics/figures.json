@@ -1,0 +1,163 @@
+[
+  {
+    "id": "figure_01",
+    "page": 1,
+    "file": "figures/figure_01.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_02",
+    "page": 1,
+    "file": "figures/figure_02.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_03",
+    "page": 1,
+    "file": "figures/figure_03.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_04",
+    "page": 1,
+    "file": "figures/figure_04.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_05",
+    "page": 1,
+    "file": "figures/figure_05.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_06",
+    "page": 9,
+    "file": "figures/figure_06.png",
+    "caption": "Figure 1: Free-range pig keeping",
+    "description": ""
+  },
+  {
+    "id": "figure_07",
+    "page": 13,
+    "file": "figures/figure_07.png",
+    "caption": "Figure 2: Semi-intensive pig keeping",
+    "description": ""
+  },
+  {
+    "id": "figure_08",
+    "page": 16,
+    "file": "figures/figure_08.png",
+    "caption": "Figure 3: Small-scale intensive pig keeping",
+    "description": ""
+  },
+  {
+    "id": "figure_09",
+    "page": 21,
+    "file": "figures/figure_09.png",
+    "caption": "Figure 4: Simple pig house",
+    "description": ""
+  },
+  {
+    "id": "figure_10",
+    "page": 24,
+    "file": "figures/figure_10.png",
+    "caption": "Figure 5: Cross section of a pig house",
+    "description": ""
+  },
+  {
+    "id": "figure_11",
+    "page": 28,
+    "file": "figures/figure_11.png",
+    "caption": "Figure 6: Self feeder",
+    "description": ""
+  },
+  {
+    "id": "figure_12",
+    "page": 29,
+    "file": "figures/figure_12.png",
+    "caption": "Figure 7: Pen and run for all types of pigs (A: side view; B: top view)",
+    "description": ""
+  },
+  {
+    "id": "figure_13",
+    "page": 31,
+    "file": "figures/figure_13.png",
+    "caption": "Figure 8: Farrowing crate with covered 'creep' area for piglets",
+    "description": ""
+  },
+  {
+    "id": "figure_14",
+    "page": 33,
+    "file": "figures/figure_14.png",
+    "caption": "Figure 9: Layout of a 5 sow unit, FRP = Farrowing and rearing pen",
+    "description": ""
+  },
+  {
+    "id": "figure_15",
+    "page": 34,
+    "file": "figures/figure_15.png",
+    "caption": "Figure 10: Pig keeping combined with on-farm fish culture",
+    "description": ""
+  },
+  {
+    "id": "figure_16",
+    "page": 37,
+    "file": "figures/figure_16.png",
+    "caption": "Figure 11: Standing reflex",
+    "description": ""
+  },
+  {
+    "id": "figure_17",
+    "page": 44,
+    "file": "figures/figure_17.png",
+    "caption": "Figure 12: The sow and the newborn piglets",
+    "description": ""
+  },
+  {
+    "id": "figure_18",
+    "page": 51,
+    "file": "figures/figure_18.png",
+    "caption": "Figure 13: Trimming the piglet's teeth",
+    "description": ""
+  },
+  {
+    "id": "figure_19",
+    "page": 52,
+    "file": "figures/figure_19.png",
+    "caption": "Figure 14: Castration of a young boar",
+    "description": ""
+  },
+  {
+    "id": "figure_20",
+    "page": 56,
+    "file": "figures/figure_20.png",
+    "caption": "Figure 15: A good feeder avoids spillage, is easy to clean and the pig cannot lie down in it.",
+    "description": ""
+  },
+  {
+    "id": "figure_21",
+    "page": 70,
+    "file": "figures/figure_21.png",
+    "caption": "Figure 16: Different signs of diseases",
+    "description": ""
+  },
+  {
+    "id": "figure_22",
+    "page": 76,
+    "file": "figures/figure_22.png",
+    "caption": "Figure 17: Life cycle of the intestinal roundworm",
+    "description": ""
+  },
+  {
+    "id": "figure_23",
+    "page": 89,
+    "file": "figures/figure_23.png",
+    "caption": "Figure 18: A - notching codes, B - an example: 1+1+10=12",
+    "description": ""
+  }
+]

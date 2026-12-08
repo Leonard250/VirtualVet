@@ -1,0 +1,13 @@
+0,1,2,3,4
+Repayment Schedule,Repayment Schedule,Repayment Schedule,Repayment Schedule,Repayment Schedule
+Rs. in lakh,Rs. in lakh,Rs. in lakh,Rs. in lakh,Rs. in lakh
+Installment No.,Loan Outstanding,Principal,Interest,Total Installment
+1,18.69,0.00,2.03,2.03
+2,18.69,2.67,2.03,4.70
+3,16.02,2.67,1.74,4.41
+4,13.35,2.67,1.45,4.12
+5,10.68,2.67,1.16,3.83
+6,8.01,2.67,0.87,3.54
+7,5.34,2.67,0.58,3.25
+8,2.67,2.67,0.29,2.96
+Total,Total,18.69,10.14,28.83

@@ -1,0 +1,4 @@
+0,1,2
+lb of lean,=,(FFLI/100) x HCWT
+where FFLI,=,fat-free lean index
+HCWT,=,"hot carcass weight, lb"

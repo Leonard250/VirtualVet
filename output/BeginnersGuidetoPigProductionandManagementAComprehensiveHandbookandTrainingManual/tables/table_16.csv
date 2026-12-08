@@ -1,0 +1,8 @@
+Field,Details
+Date,Date of feeding
+Pig ID,Identification number of the pig
+Feed Type,Type of feed given
+Quantity,Amount of feed provided
+Feed Composition,Nutritional breakdown (if applicable)
+Feeding Method,"Method of feeding (e.g., ad libitum, restricted)"
+Notes,Any additional observations or issues

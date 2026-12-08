@@ -1,0 +1,800 @@
+[
+  {
+    "id": "figure_01",
+    "page": 1,
+    "file": "figures/figure_01.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_02",
+    "page": 1,
+    "file": "figures/figure_02.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_03",
+    "page": 2,
+    "file": "figures/figure_03.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_04",
+    "page": 2,
+    "file": "figures/figure_04.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_05",
+    "page": 2,
+    "file": "figures/figure_05.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_06",
+    "page": 2,
+    "file": "figures/figure_06.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_07",
+    "page": 2,
+    "file": "figures/figure_07.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_08",
+    "page": 2,
+    "file": "figures/figure_08.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_09",
+    "page": 2,
+    "file": "figures/figure_09.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_10",
+    "page": 2,
+    "file": "figures/figure_10.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_11",
+    "page": 2,
+    "file": "figures/figure_11.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_12",
+    "page": 2,
+    "file": "figures/figure_12.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_13",
+    "page": 2,
+    "file": "figures/figure_13.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_14",
+    "page": 4,
+    "file": "figures/figure_14.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_15",
+    "page": 5,
+    "file": "figures/figure_15.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_16",
+    "page": 6,
+    "file": "figures/figure_16.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_17",
+    "page": 6,
+    "file": "figures/figure_17.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_18",
+    "page": 6,
+    "file": "figures/figure_18.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_19",
+    "page": 6,
+    "file": "figures/figure_19.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_20",
+    "page": 6,
+    "file": "figures/figure_20.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_21",
+    "page": 7,
+    "file": "figures/figure_21.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_22",
+    "page": 9,
+    "file": "figures/figure_22.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_23",
+    "page": 11,
+    "file": "figures/figure_23.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_24",
+    "page": 12,
+    "file": "figures/figure_24.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_25",
+    "page": 13,
+    "file": "figures/figure_25.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_26",
+    "page": 13,
+    "file": "figures/figure_26.png",
+    "caption": "Insulation of the huts improves thermal ­environment on cold as well as on hot days.",
+    "description": ""
+  },
+  {
+    "id": "figure_27",
+    "page": 14,
+    "file": "figures/figure_27.png",
+    "caption": "Cooling measures on warm days are essential for a sow's well being and thus also for her fertility.",
+    "description": ""
+  },
+  {
+    "id": "figure_28",
+    "page": 15,
+    "file": "figures/figure_28.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_29",
+    "page": 16,
+    "file": "figures/figure_29.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_30",
+    "page": 16,
+    "file": "figures/figure_30.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_31",
+    "page": 16,
+    "file": "figures/figure_31.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_32",
+    "page": 17,
+    "file": "figures/figure_32.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_33",
+    "page": 18,
+    "file": "figures/figure_33.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_34",
+    "page": 19,
+    "file": "figures/figure_34.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_35",
+    "page": 20,
+    "file": "figures/figure_35.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_36",
+    "page": 22,
+    "file": "figures/figure_36.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_37",
+    "page": 23,
+    "file": "figures/figure_37.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_38",
+    "page": 24,
+    "file": "figures/figure_38.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_39",
+    "page": 24,
+    "file": "figures/figure_39.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_40",
+    "page": 24,
+    "file": "figures/figure_40.png",
+    "caption": "A catch boar in the sow group will detect returns to oestrus.",
+    "description": ""
+  },
+  {
+    "id": "figure_41",
+    "page": 25,
+    "file": "figures/figure_41.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_42",
+    "page": 25,
+    "file": "figures/figure_42.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_43",
+    "page": 26,
+    "file": "figures/figure_43.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_44",
+    "page": 26,
+    "file": "figures/figure_44.png",
+    "caption": "Long term improvement of general health is an important part of fertility measures.",
+    "description": ""
+  },
+  {
+    "id": "figure_45",
+    "page": 27,
+    "file": "figures/figure_45.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_46",
+    "page": 28,
+    "file": "figures/figure_46.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_47",
+    "page": 30,
+    "file": "figures/figure_47.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_48",
+    "page": 30,
+    "file": "figures/figure_48.png",
+    "caption": "Lateral position",
+    "description": ""
+  },
+  {
+    "id": "figure_49",
+    "page": 31,
+    "file": "figures/figure_49.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_50",
+    "page": 31,
+    "file": "figures/figure_50.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_51",
+    "page": 33,
+    "file": "figures/figure_51.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_52",
+    "page": 34,
+    "file": "figures/figure_52.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_53",
+    "page": 34,
+    "file": "figures/figure_53.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_54",
+    "page": 34,
+    "file": "figures/figure_54.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_55",
+    "page": 35,
+    "file": "figures/figure_55.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_56",
+    "page": 36,
+    "file": "figures/figure_56.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_57",
+    "page": 38,
+    "file": "figures/figure_57.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_58",
+    "page": 38,
+    "file": "figures/figure_58.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_59",
+    "page": 38,
+    "file": "figures/figure_59.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_60",
+    "page": 39,
+    "file": "figures/figure_60.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_61",
+    "page": 39,
+    "file": "figures/figure_61.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_62",
+    "page": 41,
+    "file": "figures/figure_62.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_63",
+    "page": 42,
+    "file": "figures/figure_63.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_64",
+    "page": 42,
+    "file": "figures/figure_64.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_65",
+    "page": 42,
+    "file": "figures/figure_65.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_66",
+    "page": 45,
+    "file": "figures/figure_66.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_67",
+    "page": 48,
+    "file": "figures/figure_67.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_68",
+    "page": 48,
+    "file": "figures/figure_68.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_69",
+    "page": 48,
+    "file": "figures/figure_69.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_70",
+    "page": 48,
+    "file": "figures/figure_70.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_71",
+    "page": 48,
+    "file": "figures/figure_71.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_72",
+    "page": 49,
+    "file": "figures/figure_72.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_73",
+    "page": 51,
+    "file": "figures/figure_73.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_74",
+    "page": 52,
+    "file": "figures/figure_74.png",
+    "caption": "An optimal lying area is clean, dry, soft, provides plenty of straw and is not dusty.",
+    "description": ""
+  },
+  {
+    "id": "figure_75",
+    "page": 53,
+    "file": "figures/figure_75.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_76",
+    "page": 55,
+    "file": "figures/figure_76.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_77",
+    "page": 55,
+    "file": "figures/figure_77.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_78",
+    "page": 56,
+    "file": "figures/figure_78.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_79",
+    "page": 57,
+    "file": "figures/figure_79.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_80",
+    "page": 59,
+    "file": "figures/figure_80.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_81",
+    "page": 59,
+    "file": "figures/figure_81.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_82",
+    "page": 60,
+    "file": "figures/figure_82.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_83",
+    "page": 61,
+    "file": "figures/figure_83.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_84",
+    "page": 62,
+    "file": "figures/figure_84.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_85",
+    "page": 63,
+    "file": "figures/figure_85.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_86",
+    "page": 65,
+    "file": "figures/figure_86.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_87",
+    "page": 65,
+    "file": "figures/figure_87.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_88",
+    "page": 66,
+    "file": "figures/figure_88.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_89",
+    "page": 67,
+    "file": "figures/figure_89.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_90",
+    "page": 68,
+    "file": "figures/figure_90.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_91",
+    "page": 68,
+    "file": "figures/figure_91.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_92",
+    "page": 69,
+    "file": "figures/figure_92.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_93",
+    "page": 69,
+    "file": "figures/figure_93.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_94",
+    "page": 69,
+    "file": "figures/figure_94.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_95",
+    "page": 70,
+    "file": "figures/figure_95.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_96",
+    "page": 71,
+    "file": "figures/figure_96.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_97",
+    "page": 71,
+    "file": "figures/figure_97.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_98",
+    "page": 71,
+    "file": "figures/figure_98.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_99",
+    "page": 73,
+    "file": "figures/figure_99.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_100",
+    "page": 75,
+    "file": "figures/figure_100.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_101",
+    "page": 76,
+    "file": "figures/figure_101.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_102",
+    "page": 78,
+    "file": "figures/figure_102.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_103",
+    "page": 79,
+    "file": "figures/figure_103.png",
+    "caption": "An optimal farrowing pen or hut meets the needs of both the sow and the piglets.",
+    "description": ""
+  },
+  {
+    "id": "figure_104",
+    "page": 80,
+    "file": "figures/figure_104.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_105",
+    "page": 81,
+    "file": "figures/figure_105.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_106",
+    "page": 83,
+    "file": "figures/figure_106.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_107",
+    "page": 84,
+    "file": "figures/figure_107.png",
+    "caption": "Ad libitum roughages like silage or fresh grass are essential during gestation and especially before birth to prevent constipation.",
+    "description": ""
+  },
+  {
+    "id": "figure_108",
+    "page": 85,
+    "file": "figures/figure_108.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_109",
+    "page": 85,
+    "file": "figures/figure_109.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_110",
+    "page": 85,
+    "file": "figures/figure_110.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_111",
+    "page": 86,
+    "file": "figures/figure_111.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_112",
+    "page": 87,
+    "file": "figures/figure_112.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_113",
+    "page": 88,
+    "file": "figures/figure_113.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_114",
+    "page": 88,
+    "file": "figures/figure_114.png",
+    "caption": "",
+    "description": ""
+  }
+]

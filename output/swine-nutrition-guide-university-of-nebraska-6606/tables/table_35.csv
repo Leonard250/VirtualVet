@@ -1,0 +1,17 @@
+Units (a,x,Multiplied by the factor below equals b,Units = c) (c,Multiplied by the factor below equals x d,Units = e)
+lb,453.6,,g,.0022,lb
+lb,.4536,,kg,2.205,lb
+kg,"1,000",,g,.001,kg
+kg,"1,000,000",,mg,.000001,kg
+g,"1,000",,mg,.001,g
+g,"1,000,000",,µg,.000001,g
+mg,"1,000",,µg,.001,mg
+mg/kg,.0001,,%,"10,000",mg/kg
+ppm,.0001,,%,"10,000",ppm
+mg/g,453.6,,mg/lb,.0022,mg/g
+mg/lb,2.2,,ppm,.4536,mg/lb
+mg/lb,2,,g/ton,.5,mg/lb
+mg/g,"1,000",,ppm,.001,mg/g
+mg/kg,1.0,,ppm,1.0,mg/kg
+g/ton,1.1,,ppm,.907,g/ton
+Mcal/lb,1000,,kcal/lb,.001,Mcal/lb

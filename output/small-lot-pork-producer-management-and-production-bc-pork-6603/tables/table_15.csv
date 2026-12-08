@@ -1,0 +1,10 @@
+INCOME ITEM,SALES.#,SALES.UNITS,AVG WEIGHT (lb / kg),PRICE PER.$,PRICE PER.UNITS,INCOME $/YR
+Weanlings,,head,,,head,
+Market Hogs,,head,,,lb / kg,
+Cull Sows,,head,,,lb / kg,
+Breeding Boars,,head,,,head,
+Carcass - Whole,,whole,,,lb / kg,
+Carcass - Half,,half,,,lb / kg,
+Carcass - Quarter,,quarter,,,lb / kg,
+Carcass - Cuts,(total weight of carcass cuts),(total weight of carcass cuts),,,lb / kg,
+A. TOTAL INCOME,A. TOTAL INCOME,A. TOTAL INCOME,A. TOTAL INCOME,A. TOTAL INCOME,A. TOTAL INCOME,

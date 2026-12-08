@@ -1,0 +1,24 @@
+,Particulars,,,,,,,,,
+1 A,Capacity,200 Yr-0,Piglets Yr-1,Yr-2,Yr-3,Yr-4,Yr-5,Yr-6,Yr-7,Yr-8
+,Income Total marketable piglets after mortality,,180,180,180,180,180,180,180,180
+i.,By Sale of Piglets,,29.25,29.25,29.25,29.25,29.25,29.25,29.25,29.25
+ii.,By Sale Empty Feed Bags,,0.10,0.10,0.10,0.10,0.10,0.10,0.10,0.10
+,Total Income,,29.35,29.35,29.35,29.35,29.35,29.35,29.35,29.35
+B,Expenditure,,,,,,,,,
+i.,Cost of piglet,,10.00,10.00,10.00,10.00,10.00,10.00,10.00,10.00
+ii.,Cost of Feed,,11.04,11.04,11.04,11.04,11.04,11.04,11.04,11.04
+iii.,Cost of Medicines & Vaccination,,0.40,0.40,0.40,0.40,0.40,0.40,0.40,0.40
+vi.,Wages,,1.00,1.00,1.00,1.00,1.00,1.00,1.00,1.00
+vii,Depreciation,,1.48,1.32,1.18,1.06,0.95,0.85,0.76,0.68
+viii,Interest on Working Capital Loan,,1.00,1.00,1.00,1.00,1.00,1.00,1.00,1.00
+ix,Interest on Term Loan,,2.03,2.03,1.74,1.45,1.16,0.87,0.58,0.29
+,Total Expenditure,,26.94,23.76,23.62,23.50,23.39,23.29,23.20,23.12
+C,Profit before tax,,2.41,5.59,5.73,5.85,5.96,6.06,6.15,6.23
+D,Income tax 33%,,0.79,1.84,1.89,1.93,1.97,2.00,2.03,2.05
+E,"Profit after interest, tax & depreciation",,1.61,3.74,3.84,3.92,3.99,4.06,4.12,4.17
+F,Term Loan Repayment,,0.00,2.70,2.70,2.70,2.70,2.70,2.70,2.52
+G,Salvage Value,,,,,,,,,5.94
+H,Cashflow for IRR,- 28.75,5.91,8.93,8.64,8.35,8.06,7.77,7.49,7.20
+I,IRR,,21.16%,,,,,,,
+J,DSCR,,2.52,1.50,1.52,1.55,1.58,1.62,1.66,1.83
+K,Average DSCR,,1.66,,,,,,,

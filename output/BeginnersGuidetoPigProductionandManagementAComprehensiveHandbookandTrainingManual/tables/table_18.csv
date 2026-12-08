@@ -1,0 +1,9 @@
+Field,Details
+Date of Sale,Date when the pig was sold
+Pig ID,Identification number of the pig
+Sale Price,Price at which the pig was sold
+Buyer Information,Name and contact details of the buyer
+Weight at Sale,Weight of the pig at the time of sale
+Payment Method,Method of payment
+Sales Channel,"Channel through which the pig was sold (e.g., auction, direct sale)"
+Notes,Any additional observations or issues

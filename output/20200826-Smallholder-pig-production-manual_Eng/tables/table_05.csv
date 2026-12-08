@@ -1,0 +1,6 @@
+Score,Condition,"Detection of ribs, backbone, ""H"" bones, and ""pin"" bones"
+1,Emaciated,Obvious
+2,Thin,Easily detected with pressure
+3,Ideal,Barely felt with firm pressure
+4,Fat,None
+5,Overly fat,None

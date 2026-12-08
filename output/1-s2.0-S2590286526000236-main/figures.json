@@ -1,0 +1,23 @@
+[
+  {
+    "id": "figure_01",
+    "page": 1,
+    "file": "figures/figure_01.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_02",
+    "page": 1,
+    "file": "figures/figure_02.png",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": "figure_03",
+    "page": 3,
+    "file": "figures/figure_03.png",
+    "caption": "Figure 1. PRISMA (Preferred Reporting Items for Systematic Reviews and Meta Analyses) flow diagram of the study selection process. WoS = Web of Science.",
+    "description": ""
+  }
+]

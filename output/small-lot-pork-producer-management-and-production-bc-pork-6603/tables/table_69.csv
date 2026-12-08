@@ -1,0 +1,8 @@
+Euthanasia Method,Weight.<2.3 kg,Weight.2.3-9.0 kg,Weight.9-32 kg,Weight.32-68 kg,Weight.68-120 kg,Weight.120-200 kg,Weight.>200 kg
+Anesthetic Overdose 2,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable
+Blunt Trauma,Conditional 3,Conditional 3,Unacceptable,Unacceptable,Unacceptable,Unacceptable,Unacceptable
+Electrocution,Unacceptable,Conditional 4,Conditional 4,Conditional 4,Unacceptable,Unacceptable,Unacceptable
+CO2 and/ or Argon Inhalation,Conditional 5,Conditional 5,Conditional 5,Unacceptable,Unacceptable,Unacceptable,Unacceptable
+Non-Penetrating Captive Bolt,Acceptable 6,Acceptable 6,Unacceptable,Unacceptable,Unacceptable,Unacceptable,Unacceptable
+Penetrating Captive Bolt 7,Unacceptable,Unacceptable,Acceptable,Acceptable,Acceptable,Conditional 8,Conditional 8
+Gunshot to Head 9,Unacceptable,Unacceptable,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable

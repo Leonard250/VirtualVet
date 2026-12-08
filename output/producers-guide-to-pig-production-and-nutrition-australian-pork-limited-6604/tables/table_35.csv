@@ -1,0 +1,6 @@
+Treatment,Diet,Ractopamine,pST
+Standard,Standard,0,-
+Hi-Spec,Hi-spec,0,-
+Hi-Spec+RAC,Hi-spec,5 ppm for 28 days,-
+Hi-Spec+RAC+daily pST,Hi-spec,5 ppm for 28 days,5 mg daily
+Hi-Spec+RAC+2x wk pST,Hi-spec,5 ppm for 28 days,20 mg twice weekly

@@ -1,0 +1,25 @@
+Head,Flare fat,Fore trotters,Hind trotters,Maximum scale wt (kg),Conversion factor
+On,In,On,On,60.0,1.000
+On,Out,On,On,59.0,1.012
+On,In,Off,On,59.5,1.011
+On,In,On,Off,59.5,1.011
+On,Out,Off,On,58.5,1.023
+On,Out,On,Off,58.5,1.023
+On,In,Off,Off,59.0,1.022
+On,Out,Off,Off,58.0,1.035
+Off,On,On,On,56.0,1.078
+Off,Out,On,On,55.0,1.092
+Off,In,Off,On,55.5,1.091
+Off,In,On,Off,55.5,1.091
+Off,Out,Off,On,54.5,1.105
+Off,Out,On,Off,54.5,1.105
+Off,In,Off,Off,55.0,1.104
+Off,Out,Off,Off,54.0,1.120
+Skull out,In,On,On,57.0,1.057
+Skull out,Out,On,On,56.5,1.071
+Skull out,In,Off,On,56.5,1.070
+Skull out,In,On,Off,56.5,1.070
+Skull out,Out,Off,On,56.0,1.083
+Skull out,Out,On,Off,56.0,1.083
+Skull out,In,Off,Off,56.0,1.082
+Skull out,Out,Off,Off,55.0,1.096
