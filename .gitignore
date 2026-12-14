@@ -1,0 +1,7 @@
+.env
+output
+vv_venv
+vv_venv/
+__pycache__/
+.DS_Store
+*.bak
