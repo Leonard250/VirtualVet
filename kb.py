@@ -23,6 +23,10 @@ DOCS_COLLECTION = "VirtualVetDocuments"     # Weaviate collection: one object pe
 STORE_IMAGES = True                         # store each figure image (JPEG) inside Weaviate
 IMAGE_MAX_SIDE = 1024                       # stored images are resized to fit this many pixels
 
+IMAGE_VECTORS = True                        # also give every figure an image vector (search by picture)
+IMAGE_EMBED_MODEL = "google/siglip2-base-patch16-224"   # runs locally, downloaded once (~1.5 GB)
+IMAGE_QUERY_TEMPLATE = "a photo of {}"      # how a text question is phrased when matched against images
+
 EMBED_MODEL = "nomic-embed-text"            # Ollama embedding model (ollama pull nomic-embed-text)
 DOC_PREFIX = "search_document: "            # nomic needs these prefixes; set both to "" for other models
 QUERY_PREFIX = "search_query: "
@@ -31,6 +35,7 @@ EMBED_BATCH = 32
 
 WEAVIATE_URL_ENV = "WEAVIATE_URL"           # names of the entries in .env
 WEAVIATE_KEY_ENV = "WEAVIATE_API_KEY"
+CONNECT_TIMEOUT = 45                        # seconds allowed for the first connection to Weaviate
 
 CHUNK_WORDS = 350                           # target size of a text chunk
 OVERLAP_WORDS = 50                          # words repeated between neighbouring chunks
@@ -107,11 +112,75 @@ class Embedder:
         return [found[k] for k in keys]
 
 
+class ImageEmbedder:
+    """SigLIP 2: puts figure images and short text descriptions into one shared vector space."""
+
+    def __init__(self, model_name: str = IMAGE_EMBED_MODEL, cache_path: Path | None = None):
+        import torch
+        from transformers import AutoModel, AutoProcessor
+
+        self.torch, self.model_name = torch, model_name
+        self.device = "mps" if torch.backends.mps.is_available() else "cuda" if torch.cuda.is_available() else "cpu"
+        print(f"Loading image model {model_name} on {self.device} (first time downloads it)...", flush=True)
+        self.processor = AutoProcessor.from_pretrained(model_name)
+        self.model = AutoModel.from_pretrained(model_name).to(self.device).eval()
+        cache_path = cache_path or output_dir() / ".embedding_cache.sqlite"
+        self.db = sqlite3.connect(str(cache_path))
+        self.db.execute("CREATE TABLE IF NOT EXISTS img (key TEXT PRIMARY KEY, vec TEXT)")
+
+    def _features(self, out):
+        t = out if self.torch.is_tensor(out) else getattr(out, "pooler_output", None)
+        if t is None:
+            t = out[0]
+        return self.torch.nn.functional.normalize(t.float(), dim=-1).cpu().tolist()
+
+    def embed_images(self, paths: list[Path], batch_size: int = 16, progress: bool = False) -> list[list[float] | None]:
+        from PIL import Image
+
+        keys = []
+        for p in paths:
+            try:
+                keys.append(hashlib.sha1(self.model_name.encode() + Path(p).read_bytes()).hexdigest())
+            except OSError:
+                keys.append(None)
+        found = {}
+        wanted = [k for k in keys if k]
+        for i in range(0, len(wanted), 500):
+            part = wanted[i:i + 500]
+            rows = self.db.execute(f"SELECT key, vec FROM img WHERE key IN ({','.join('?' * len(part))})", part)
+            found.update({k: json.loads(v) for k, v in rows})
+        todo = [i for i, k in enumerate(keys) if k and k not in found]
+        for n, start in enumerate(range(0, len(todo), batch_size)):
+            idx = todo[start:start + batch_size]
+            images = [Image.open(paths[i]).convert("RGB") for i in idx]
+            with self.torch.no_grad():
+                inputs = self.processor(images=images, return_tensors="pt").to(self.device)
+                vectors = self._features(self.model.get_image_features(**inputs))
+            self.db.executemany("INSERT OR REPLACE INTO img VALUES (?, ?)",
+                                [(keys[i], json.dumps(v)) for i, v in zip(idx, vectors)])
+            self.db.commit()
+            found.update({keys[i]: v for i, v in zip(idx, vectors)})
+            if progress and (n % 10 == 0 or start + batch_size >= len(todo)):
+                print(f"  embedded {min(start + batch_size, len(todo))}/{len(todo)} new images", flush=True)
+        return [found.get(k) if k else None for k in keys]
+
+    def embed_query(self, text: str) -> list[float]:
+        with self.torch.no_grad():
+            inputs = self.processor(text=[IMAGE_QUERY_TEMPLATE.format(text)], padding="max_length", max_length=64,
+                                    truncation=True, return_tensors="pt").to(self.device)
+            return self._features(self.model.get_text_features(**inputs))[0]
+
+    def embed_photo(self, path: Path) -> list[float]:
+        return self.embed_images([Path(path)])[0]
+
+
 def connect():
     import weaviate
-    from weaviate.classes.init import Auth
+    from weaviate.classes.init import AdditionalConfig, Auth, Timeout
 
     load_env()
+    # The first gRPC handshake to Weaviate Cloud can take 10+ s on slow links; the client's 2 s default fails.
+    config = AdditionalConfig(timeout=Timeout(init=CONNECT_TIMEOUT, query=60, insert=180))
     url, key = os.environ.get(WEAVIATE_URL_ENV, "").strip(), os.environ.get(WEAVIATE_KEY_ENV, "").strip()
     if not url:
         sys.exit(f"Add your Weaviate address to .env, e.g.\n  {WEAVIATE_URL_ENV}=https://xxxx.weaviate.cloud\n"
@@ -119,13 +188,17 @@ def connect():
     parsed = urlparse(url if "://" in url else "https://" + url)
     if parsed.hostname in ("localhost", "127.0.0.1"):
         return weaviate.connect_to_local(host=parsed.hostname, port=parsed.port or 8080,
-                                         grpc_port=int(os.environ.get("WEAVIATE_GRPC_PORT", "50051")))
+                                         grpc_port=int(os.environ.get("WEAVIATE_GRPC_PORT", "50051")),
+                                         additional_config=config)
     if not key:
         sys.exit(f"Add {WEAVIATE_KEY_ENV}=... to .env")
-    return weaviate.connect_to_weaviate_cloud(cluster_url=url, auth_credentials=Auth.api_key(key))
+    return weaviate.connect_to_weaviate_cloud(cluster_url=url, auth_credentials=Auth.api_key(key),
+                                             additional_config=config)
 
 
-def create_collection(client, recreate: bool) -> None:
+def create_collection(client, recreate: bool) -> bool:
+    """Create the chunk collection and, if the Weaviate plan allows a second one, the per-manual
+    collection. Returns True when the per-manual collection is available."""
     from weaviate.classes.config import Configure, DataType, Property
 
     def text(name, searchable=True):
@@ -134,15 +207,17 @@ def create_collection(client, recreate: bool) -> None:
     def texts(name, searchable=True):
         return Property(name=name, data_type=DataType.TEXT_ARRAY, index_searchable=searchable)
 
-    def make(name, properties):
+    def make(name, properties, vector_names):
         if client.collections.exists(name):
             if not recreate:
                 return
             client.collections.delete(name)
         try:
-            client.collections.create(name, properties=properties, vector_config=Configure.Vectors.self_provided())
+            config = [Configure.Vectors.self_provided(name=v) for v in vector_names]
+            client.collections.create(name, properties=properties, vector_config=config)
         except (AttributeError, TypeError):
-            client.collections.create(name, properties=properties, vectorizer_config=Configure.Vectorizer.none())
+            config = [Configure.NamedVectors.none(name=v) for v in vector_names]
+            client.collections.create(name, properties=properties, vectorizer_config=config)
 
     make(COLLECTION, [
         text("text"), text("section"), text("caption"), text("source"), text("title", False),
@@ -156,7 +231,21 @@ def create_collection(client, recreate: bool) -> None:
         Property(name="image", data_type=DataType.BLOB),
         # tables
         text("table_html", False),
-    ])
+    ], ["text", "image"])
+    try:
+        make_docs(make, text)
+        return True
+    except Exception as e:                  # e.g. free sandboxes allow only one collection
+        if "limit" not in str(e).lower():
+            raise
+        print(f"Note: {DOCS_COLLECTION} was not created ({e.__class__.__name__}: this Weaviate plan limits "
+              f"the number of collections). Search does not need it; continuing without it.")
+        return False
+
+
+def make_docs(make, text) -> None:
+    from weaviate.classes.config import DataType, Property
+
     make(DOCS_COLLECTION, [
         text("source"), text("title"), text("markdown"),
         Property(name="pages", data_type=DataType.INT),
@@ -164,7 +253,7 @@ def create_collection(client, recreate: bool) -> None:
         Property(name="n_tables", data_type=DataType.INT),
         Property(name="n_figures", data_type=DataType.INT),
         Property(name="n_logos_dropped", data_type=DataType.INT),
-    ])
+    ], ["text"])
 
 
 def get_image(client, chunk_id: str) -> bytes | None:
@@ -194,9 +283,29 @@ def search(client, embedder: Embedder, question: str, k: int = TOP_K, alpha: flo
     vector = embedder.embed([question], QUERY_PREFIX)[0]
     filters = Filter.by_property("chunk_type").contains_any(chunk_types) if chunk_types else None
     response = collection.query.hybrid(
-        query=question, vector=vector, alpha=alpha, limit=k, filters=filters,
+        query=question, vector=vector, alpha=alpha, limit=k, filters=filters, target_vector="text",
         query_properties=["text", "caption^2", "keywords^2", "purpose", "section"],
         return_properties=SEARCH_PROPERTIES,
         return_metadata=MetadataQuery(score=True),
     )
     return [{**obj.properties, "score": round(obj.metadata.score or 0.0, 4)} for obj in response.objects]
+
+
+def search_images(client, image_embedder: ImageEmbedder, question: str, k: int = TOP_K) -> list[dict]:
+    """Find figures whose IMAGE matches a text question (not just their description)."""
+    return _near_image(client, image_embedder.embed_query(question), k)
+
+
+def search_by_photo(client, image_embedder: ImageEmbedder, photo_path, k: int = TOP_K) -> list[dict]:
+    """Find figures in the manuals that look like a photo (e.g. a farmer's picture of a sick pig)."""
+    return _near_image(client, image_embedder.embed_photo(Path(photo_path)), k)
+
+
+def _near_image(client, vector: list[float], k: int) -> list[dict]:
+    from weaviate.classes.query import MetadataQuery
+
+    collection = client.collections.get(COLLECTION)
+    response = collection.query.near_vector(near_vector=vector, target_vector="image", limit=k,
+                                            return_properties=SEARCH_PROPERTIES,
+                                            return_metadata=MetadataQuery(distance=True))
+    return [{**o.properties, "score": round(1 - (o.metadata.distance or 0.0), 4)} for o in response.objects]

@@ -5,3 +5,4 @@ vv_venv/
 __pycache__/
 .DS_Store
 *.bak
+web_sources/

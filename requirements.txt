@@ -4,3 +4,4 @@ anthropic         # figure agent via the CMU AI Gateway (Anthropic format)
 python-dotenv     # reads LLM_API_KEY / WEAVIATE_* from .env
 weaviate-client   # build_index.py / search_test.py
 easyocr           # optional OCR engine (ocrmac is used by default on Mac)
+transformers      # SigLIP 2 image vectors (already installed with docling)

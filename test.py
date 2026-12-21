@@ -1,4 +1,4 @@
-%!pip -q install -U transformers accelerate
+
 import torch, math
 from transformers import AutoTokenizer, AutoModelForCausalLM
 

@@ -178,11 +178,103 @@ def keywords_of(text: str) -> set[str]:
     return {w for w in re.findall(r"[a-z]{4,}", text.lower()) if w not in STOPWORDS}
 
 
-def figure_context(doc: DoclingDocument, pic: PictureItem, items: list, title: str, window: int = 4) -> dict:
+CAPTION_START = re.compile(rf"^\s*{FIG_WORDS}\.?\s*\d", re.I)
+
+
+def _caption_lines(lines: list[str]) -> str:
+    """First line that starts like "Fig. 12", plus the lines that continue its sentence."""
+    lines = [" ".join(l.split()) for l in lines if l.strip()]
+    for i, line in enumerate(lines):
+        if CAPTION_START.match(line):
+            out = [line]
+            for nxt in lines[i + 1:i + 6]:
+                if out[-1].endswith((".", ")", ":")) and nxt[:1].isupper():
+                    break
+                out.append(nxt)
+            return " ".join(out)
+    return ""
+
+
+def caption_from_pdf_text(pdf_path: Path | None, doc: DoclingDocument, pic: PictureItem) -> str:
+    """Read a caption straight from the PDF just below a figure.
+
+    Docling sometimes takes a caption into the picture's area and drops its text; the words are
+    still in the PDF, so look in a band around the figure's lower edge.
+    """
+    if pdf_path is None or not pdf_path.exists() or not pic.prov:
+        return ""
+    try:
+        import pypdfium2 as pdfium
+
+        prov = pic.prov[0]
+        size = doc.pages[prov.page_no].size
+        box = prov.bbox.to_bottom_left_origin(page_height=size.height)
+        if box.r - box.l < 72 and box.t - box.b < 72:        # icons and logos (under 1 inch): no caption
+            return ""
+        text_page = pdfium.PdfDocument(str(pdf_path))[prov.page_no - 1].get_textpage()
+        bottom, top = max(0.0, box.b - 50), min(size.height, box.b + 45)
+        # Directly under the figure first (figures side by side each have their own caption),
+        # then across the whole page (a centred caption can be wider than its figure).
+        for left, right in ((max(0.0, box.l - 6), min(size.width, box.r + 6)), (0.0, size.width)):
+            text = text_page.get_text_bounded(left=left, right=right, bottom=bottom, top=top)
+            found = _caption_lines(re.split(r"[\r\n]+", text))
+            if found:
+                return found
+        return ""
+    except Exception as e:
+        log.debug("Caption lookup in %s failed: %s", pdf_path.name, e)
+        return ""
+
+
+def find_caption(doc: DoclingDocument, pic: PictureItem, items: list, idx: int, pdf_path: Path | None,
+                 taken: set) -> str:
+    """Caption of a figure: Docling's link first, else the "Fig. N ..." text right after the figure,
+    else the caption text in the PDF below it, else the "Fig. N ..." text right before it."""
     caption = (pic.caption_text(doc) or "").strip()
+    if caption or idx < 0:
+        return caption
+    page = page_of(pic)
+
+    def neighbour(j):
+        if 0 <= j < len(items):
+            it = items[j]
+            if (isinstance(it, TextItem) and it.self_ref not in taken and page_of(it) == page
+                    and CAPTION_START.match(it.text) and len(it.text.split()) <= 90):
+                return it.text.strip()
+        return ""
+
+    for found in (neighbour(idx + 1), caption_from_pdf_text(pdf_path, doc, pic), neighbour(idx - 1)):
+        if found and _fig_key(found, page) not in taken:      # another figure's or table's caption: not ours
+            return found
+    return ""
+
+
+def _fig_key(text: str, page) -> str:
+    m = FIG_LABEL.search(text or "")
+    return f"label:{m.group(1).lower()}@{page}" if m else ""
+
+
+def linked_captions(doc: DoclingDocument) -> set:
+    """Captions Docling already linked to a figure or table: their refs, plus their numbers and pages
+    as "label:3.2@14" (manuals often restart numbering per section, so a number alone is not unique)."""
+    taken = set()
+    for obj in list(doc.pictures) + list(doc.tables):
+        for ref in getattr(obj, "captions", None) or []:
+            taken.add(ref.cref)
+            try:
+                taken.add(_fig_key(ref.resolve(doc).text, page_of(obj)))
+            except Exception:
+                pass
+    taken.discard("")
+    return taken
+
+
+def figure_context(doc: DoclingDocument, pic: PictureItem, items: list, title: str, window: int = 4,
+                   pdf_path: Path | None = None, taken: set | None = None) -> dict:
     page = page_of(pic)
     refs = [it.self_ref for it in items]
     idx = refs.index(pic.self_ref) if pic.self_ref in refs else -1
+    caption = find_caption(doc, pic, items, idx, pdf_path, taken if taken is not None else linked_captions(doc))
 
     section = ""
     for it in reversed(items[:idx] if idx >= 0 else []):
@@ -781,17 +873,18 @@ def build_outputs(doc: DoclingDocument, name: str, source_name: str, pdf_path: P
 
     items = [it for it, _ in doc.iterate_items()]
     title = doc_title(doc, name)
+    taken = linked_captions(doc)
     jobs = []
     for i, pic in enumerate(doc.pictures, 1):
         fig_id = f"figure_{i:02d}"
         png = out / "figures" / f"{fig_id}.png"
-        ctx = figure_context(doc, pic, items, title)
+        ctx = figure_context(doc, pic, items, title, pdf_path=pdf_path, taken=taken)
         img = figure_image(doc, pic, pdf_path, png if reuse_pngs else None)
         if img is not None and not (reuse_pngs and png.exists()):
             img.save(png)
         old = (previous or {}).get(fig_id)
         reused = None
-        if reusable(old, describer):
+        if reusable(old, describer) and (old.get("caption") or "") == ctx["caption"]:
             reused = {k: old.get(k, "") for k in ("status", "category", "description", "described_by")}
             reused["fields"] = old.get("fields", {})
         page_img = None

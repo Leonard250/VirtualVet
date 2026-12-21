@@ -2,6 +2,8 @@
 
 Run:  python search_test.py      then type questions; press Enter on an empty line to quit.
 Prefix a question with  fig:  to search only figures, or  table:  for tables only.
+Prefix with  img:  to match the question against the figure IMAGES themselves,
+or type  photo: /path/to/picture.jpg  to find figures that look like a photo.
 """
 
 import textwrap
@@ -29,6 +31,7 @@ def show(results: list[dict]) -> None:
 def main():
     kb.load_env()
     embedder = kb.Embedder()
+    image_embedder = None
     client = kb.connect()
     try:
         if not client.collections.exists(kb.COLLECTION):
@@ -42,6 +45,17 @@ def main():
                 break
             if not question:
                 break
+            low = question.lower()
+            if low.startswith(("img:", "photo:")):
+                if image_embedder is None:
+                    image_embedder = kb.ImageEmbedder()
+                if low.startswith("img:"):
+                    show(kb.search_images(client, image_embedder, question[4:].strip()))
+                else:
+                    path = question[6:].strip().strip("'\"")
+                    show(kb.search_by_photo(client, image_embedder, path) if path and __import__("os").path.exists(path)
+                         else [])
+                continue
             types = None
             for prefix, kind in (("fig:", "figure"), ("table:", "table")):
                 if question.lower().startswith(prefix):

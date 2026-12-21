@@ -207,6 +207,23 @@ def prepare(raw_chunks: list[dict], extras: DocExtras | None = None) -> list[dic
     return prepared
 
 
+def alignment_check(chunks: list[dict], image_vectors: dict, image_embedder, sample: int = 40) -> None:
+    """Sanity check: does each figure's caption find its own image among the sampled figures?"""
+    captioned = [i for i in image_vectors if len(chunks[i].get("caption", "").split()) >= 3][:sample]
+    if len(captioned) < 5:
+        return
+    import numpy as np
+
+    images = np.array([image_vectors[i] for i in captioned])
+    hits = 0
+    for row, i in enumerate(captioned):
+        q = np.array(image_embedder.embed_query(chunks[i]["caption"]))
+        ranking = np.argsort(-(images @ q))
+        hits += int(row in ranking[:5])
+    print(f"Image search check: {hits}/{len(captioned)} captions found their own figure in the top 5 "
+          f"(random guessing would give about {min(5, len(captioned)) * 100 // len(captioned)}%)")
+
+
 def document_records(out: Path, chunks: list[dict]) -> list[dict]:
     per_doc: dict[str, Counter] = {}
     pages: dict[str, int] = {}
@@ -255,11 +272,25 @@ def main():
     vectors = kb.Embedder().embed([c["embed_text"] for c in chunks], kb.DOC_PREFIX, progress=True)
     print(f"Embeddings ready in {time.time() - t0:.0f}s ({len(vectors[0])} dimensions)")
 
+    image_vectors: dict[int, list[float]] = {}
+    image_embedder = None
+    if kb.IMAGE_VECTORS:
+        figure_idx = [i for i, c in enumerate(chunks)
+                      if c["chunk_type"] == "figure" and c.get("image_path") and (out / c["image_path"]).exists()]
+        if figure_idx:
+            print(f"Embedding {len(figure_idx)} figure images with {kb.IMAGE_EMBED_MODEL}...")
+            t0 = time.time()
+            image_embedder = kb.ImageEmbedder()
+            found = image_embedder.embed_images([out / chunks[i]["image_path"] for i in figure_idx], progress=True)
+            image_vectors = {i: v for i, v in zip(figure_idx, found) if v}
+            print(f"Image vectors ready in {time.time() - t0:.0f}s ({len(image_vectors)} figures)")
+            alignment_check(chunks, image_vectors, image_embedder)
+
     from weaviate.util import generate_uuid5
 
     client = kb.connect()
     try:
-        kb.create_collection(client, recreate=RECREATE_COLLECTION)
+        has_docs = kb.create_collection(client, recreate=RECREATE_COLLECTION)
         collection = client.collections.get(kb.COLLECTION)
         print(f"Uploading {len(chunks)} chunks to {kb.COLLECTION}"
               f"{' with figure images' if kb.STORE_IMAGES else ''}...")
@@ -272,26 +303,32 @@ def main():
                     if encoded:
                         props["image"] = encoded
                         images += 1
-                batch.add_object(properties=props, vector=v, uuid=generate_uuid5(c["chunk_id"]))
+                named = {"text": v}
+                if n - 1 in image_vectors:
+                    named["image"] = image_vectors[n - 1]
+                batch.add_object(properties=props, vector=named, uuid=generate_uuid5(c["chunk_id"]))
                 if n % 1000 == 0:
                     print(f"  uploaded {n}/{len(chunks)}", flush=True)
         failed = collection.batch.failed_objects
         if failed:
             print(f"{len(failed)} chunks failed to upload. First error: {failed[0].message}")
 
-        docs = client.collections.get(kb.DOCS_COLLECTION)
-        records = document_records(out, chunks)
-        with docs.batch.fixed_size(batch_size=5) as batch:
-            for r in records:
-                batch.add_object(properties=r, uuid=generate_uuid5(r["source"]))
-        if docs.batch.failed_objects:
-            print(f"{len(docs.batch.failed_objects)} manuals failed to upload: "
-                  f"{docs.batch.failed_objects[0].message}")
+        docs_note = ""
+        if has_docs:
+            docs = client.collections.get(kb.DOCS_COLLECTION)
+            records = document_records(out, chunks)
+            with docs.batch.fixed_size(batch_size=5) as batch:
+                for r in records:
+                    batch.add_object(properties=r, uuid=generate_uuid5(r["source"]))
+            if docs.batch.failed_objects:
+                print(f"{len(docs.batch.failed_objects)} manuals failed to upload: "
+                      f"{docs.batch.failed_objects[0].message}")
+            total_docs = docs.aggregate.over_all(total_count=True).total_count
+            docs_note = f", {total_docs} manuals in {kb.DOCS_COLLECTION}"
 
         total = collection.aggregate.over_all(total_count=True).total_count
-        total_docs = docs.aggregate.over_all(total_count=True).total_count
-        print(f"Done: {total} chunks ({images} with images) in {kb.COLLECTION}, "
-              f"{total_docs} manuals in {kb.DOCS_COLLECTION}.")
+        print(f"Done: {total} chunks ({images} with stored images, {len(image_vectors)} with image vectors) "
+              f"in {kb.COLLECTION}{docs_note}.")
         print("Try it with: python search_test.py")
     finally:
         client.close()
