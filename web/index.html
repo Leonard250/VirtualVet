@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VirtualVet – pig health assistant</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --panel: #ffffff; --ink: #1f2a24; --muted: #5d6b63; --line: #e2e0d8;
+    --brand: #2f6b4f; --brand-ink: #ffffff; --brand-soft: #e6f0ea;
+    --user: #2f6b4f; --user-ink: #ffffff;
+    --warn-bg: #fdecea; --warn-line: #e3a29b; --warn-ink: #7a1f17;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg); color: var(--ink); display: flex; flex-direction: column;
+  }
+  header {
+    display: flex; align-items: center; gap: 12px; padding: 10px 16px;
+    background: var(--panel); border-bottom: 1px solid var(--line);
+  }
+  header .logo { width: 34px; height: 34px; border-radius: 9px; background: var(--brand);
+    display: grid; place-items: center; color: var(--brand-ink); font-weight: 700; }
+  header h1 { font-size: 18px; margin: 0; }
+  header p { margin: 0; font-size: 13px; color: var(--muted); }
+  header .spacer { flex: 1; }
+  button { font: inherit; cursor: pointer; }
+  .btn { border: 1px solid var(--line); background: var(--panel); color: var(--ink);
+    padding: 7px 12px; border-radius: 10px; }
+  .btn:hover { border-color: var(--brand); }
+
+  main { flex: 1; overflow-y: auto; padding: 18px 12px 8px; }
+  .thread { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+
+  .welcome { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+  .welcome h2 { margin: 0 0 6px; font-size: 18px; }
+  .welcome ul { margin: 8px 0 0; padding-left: 20px; color: var(--muted); }
+  .examples { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .examples button { border: 1px solid var(--line); background: var(--brand-soft); color: var(--brand);
+    border-radius: 999px; padding: 6px 12px; font-size: 14px; text-align: left; }
+
+  .msg { display: flex; flex-direction: column; }
+  .msg.user { align-items: flex-end; }
+  .bubble { max-width: 92%; border-radius: var(--radius); padding: 12px 14px; }
+  .user .bubble { background: var(--user); color: var(--user-ink); white-space: pre-wrap; }
+  .user .photos { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; margin-bottom: 6px; }
+  .user .photos img { width: 110px; height: 110px; object-fit: cover; border-radius: 10px; border: 1px solid var(--line); }
+  .bot .bubble { background: var(--panel); border: 1px solid var(--line); width: 100%; max-width: 100%; }
+
+  .answer h2, .answer h3, .answer h4 { font-size: 16px; margin: 16px 0 6px; color: var(--brand); }
+  .answer h2:first-child, .answer h3:first-child, .answer p:first-child { margin-top: 0; }
+  .answer p { margin: 8px 0; }
+  .answer ul, .answer ol { margin: 6px 0; padding-left: 22px; }
+  .answer li { margin: 3px 0; }
+  .answer hr { border: none; border-top: 1px solid var(--line); margin: 14px 0; }
+  .answer .urgency { font-weight: 700; padding: 8px 12px; border-radius: 10px; background: var(--brand-soft); }
+  .answer .urgency.emergency { background: var(--warn-bg); color: var(--warn-ink); }
+  a.cite { font-size: 12px; vertical-align: super; text-decoration: none; color: var(--brand);
+    background: var(--brand-soft); border-radius: 6px; padding: 0 4px; margin-left: 1px; }
+
+  .warning { background: var(--warn-bg); border: 1px solid var(--warn-line); color: var(--warn-ink);
+    border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; font-size: 15px; }
+  .warning strong { display: block; margin-bottom: 2px; }
+
+  details { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
+  summary { cursor: pointer; font-weight: 600; color: var(--muted); font-size: 14px; }
+  .refs { margin: 8px 0 0; padding-left: 0; list-style: none; font-size: 14px; }
+  .refs li { padding: 6px 8px; border-radius: 8px; }
+  .refs li:target { background: #fff6d6; }
+  .refs .file { color: var(--muted); font-size: 12px; word-break: break-all; }
+  .refs a { color: var(--brand); }
+
+  .pictures { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 8px; }
+  .pictures figure { margin: 0; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .pictures img { width: 100%; height: 130px; object-fit: cover; display: block; background: #ddd; }
+  .pictures figcaption { font-size: 12px; padding: 6px 8px; color: var(--muted); }
+  .note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+
+  .thinking { color: var(--muted); font-style: italic; display: flex; align-items: center; gap: 10px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--brand); animation: pulse 1.2s infinite ease-in-out; }
+  .dot:nth-child(2) { animation-delay: .2s; } .dot:nth-child(3) { animation-delay: .4s; }
+  @keyframes pulse { 0%, 80%, 100% { opacity: .25; } 40% { opacity: 1; } }
+  .error { color: var(--warn-ink); }
+
+  footer { background: var(--panel); border-top: 1px solid var(--line); padding: 10px 12px 12px; }
+  .composer { max-width: 860px; margin: 0 auto; }
+  .previews { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+  .previews:empty { display: none; }
+  .preview { position: relative; }
+  .preview img { width: 64px; height: 64px; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); }
+  .preview button { position: absolute; top: -6px; right: -6px; width: 22px; height: 22px; border-radius: 50%;
+    border: none; background: var(--ink); color: #fff; font-size: 13px; line-height: 22px; padding: 0; }
+  .row { display: flex; gap: 8px; align-items: flex-end; }
+  textarea { flex: 1; resize: none; font: inherit; padding: 10px 12px; border: 1px solid var(--line);
+    border-radius: 12px; min-height: 46px; max-height: 180px; background: var(--bg); color: var(--ink); }
+  textarea:focus { outline: 2px solid var(--brand-soft); border-color: var(--brand); }
+  .icon-btn { width: 46px; height: 46px; border-radius: 12px; border: 1px solid var(--line);
+    background: var(--panel); display: grid; place-items: center; flex: none; }
+  .icon-btn svg { width: 22px; height: 22px; }
+  .send { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
+  .send:disabled { opacity: .5; cursor: default; }
+  .hint { font-size: 12px; color: var(--muted); margin-top: 6px; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  @media (max-width: 600px) {
+    header p { display: none; }
+    .bubble { max-width: 100%; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo" aria-hidden="true">V</div>
+  <div>
+    <h1>VirtualVet</h1>
+    <p>Pig health help with references. Not a replacement for a veterinarian.</p>
+  </div>
+  <div class="spacer"></div>
+  <button class="btn" id="newCase" title="Start talking about a different pig or problem">New case</button>
+</header>
+
+<main id="scroller">
+  <div class="thread" id="thread">
+    <div class="welcome" id="welcome">
+      <h2>What is happening with your pig?</h2>
+      <div>Describe the problem, and add a photo if you can. VirtualVet will say how urgent it looks,
+        what might be causing it, and what you can do now, with references to pig-health manuals.</div>
+      <ul>
+        <li>Good photos: close, in daylight, showing the sick part and the whole pig.</li>
+        <li>Useful details: age, how many pigs are sick, how long, eating and drinking, temperature.</li>
+      </ul>
+      <div class="examples">
+        <button>My piglets have yellow diarrhoea and are getting weak. What should I do?</button>
+        <button>A grower has red-purple skin, high fever and will not eat. One pig died yesterday.</button>
+        <button>My sow is straining to farrow for 2 hours and no piglet has come out.</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="composer">
+    <div class="previews" id="previews"></div>
+    <div class="row">
+      <label class="icon-btn" title="Add photos" for="photoInput">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+        <span class="visually-hidden">Add photos</span>
+      </label>
+      <input type="file" id="photoInput" accept="image/*" multiple class="visually-hidden">
+      <textarea id="question" rows="1" placeholder="Describe the problem…" aria-label="Your question"></textarea>
+      <button class="icon-btn send" id="send" title="Send" aria-label="Send">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+      </button>
+    </div>
+    <div class="hint">Enter to send, Shift+Enter for a new line. Up to 4 photos. Answers take about half a minute.</div>
+  </div>
+</footer>
+
+<script>
+const MAX_PHOTOS = 4, MAX_SIDE = 1568;
+const $ = (id) => document.getElementById(id);
+const thread = $("thread"), scroller = $("scroller"), questionBox = $("question"), sendBtn = $("send");
+let caseId = "", photos = [], busy = false, answerCount = 0;
+
+// ---------- photos: shrink in the browser before sending ----------
+function shrink(file) {
+  return new Promise((resolve, reject) => {
+    const url = URL.createObjectURL(file);
+    const img = new Image();
+    img.onload = () => {
+      const scale = Math.min(1, MAX_SIDE / Math.max(img.width, img.height));
+      const canvas = document.createElement("canvas");
+      canvas.width = Math.round(img.width * scale); canvas.height = Math.round(img.height * scale);
+      canvas.getContext("2d").drawImage(img, 0, 0, canvas.width, canvas.height);
+      URL.revokeObjectURL(url);
+      resolve(canvas.toDataURL("image/jpeg", 0.85));
+    };
+    img.onerror = () => { URL.revokeObjectURL(url); reject(new Error(file.name)); };
+    img.src = url;
+  });
+}
+
+$("photoInput").addEventListener("change", async (e) => {
+  for (const file of [...e.target.files]) {
+    if (photos.length >= MAX_PHOTOS) { alert(`You can add up to ${MAX_PHOTOS} photos.`); break; }
+    try { photos.push(await shrink(file)); }
+    catch { alert(`This photo could not be opened: ${file.name}. Try a JPG or PNG.`); }
+  }
+  e.target.value = "";
+  drawPreviews();
+});
+
+function drawPreviews() {
+  const box = $("previews"); box.innerHTML = "";
+  photos.forEach((src, i) => {
+    const div = document.createElement("div"); div.className = "preview";
+    div.innerHTML = `<img alt="Photo ${i + 1}"><button title="Remove" aria-label="Remove photo">×</button>`;
+    div.querySelector("img").src = src;
+    div.querySelector("button").onclick = () => { photos.splice(i, 1); drawPreviews(); };
+    box.appendChild(div);
+  });
+}
+
+// ---------- small, safe markdown renderer ----------
+function esc(s) {
+  return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+function inline(s, refPrefix, known) {
+  s = esc(s);
+  s = s.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+  s = s.replace(/(^|[\s(])\*(?!\s)(.+?)\*(?=[\s.,;:)!?]|$)/g, "$1<em>$2</em>");
+  s = s.replace(/\[(\d+(?:\s*[,–-]\s*\d+)*)\]/g, (m, nums) =>
+    nums.split(/\s*,\s*/).map((n) => known.has(n.trim())
+      ? `<a class="cite" href="#${refPrefix}${n.trim()}">${n.trim()}</a>` : `<a class="cite">${esc(n.trim())}</a>`).join(""));
+  return s;
+}
+// The answer's section names, recognised even when the model writes them without "##".
+const HEADING_LINE = /^\**((?:what i see in the photo|most likely causes|what to do now|do not|call a vet or the veterinary office if|preventing it next time)(?:\s*\([^)]*\))?)\**:?\**$/i;
+function renderMarkdown(text, refPrefix, known) {
+  const out = []; let list = null, para = [];
+  const flushPara = () => { if (para.length) { out.push(`<p>${inline(para.join(" "), refPrefix, known)}</p>`); para = []; } };
+  const closeList = () => { if (list) { out.push(`</${list}>`); list = null; } };
+  for (const raw of text.split("\n")) {
+    const line = raw.trim();
+    let m;
+    if (!line) { flushPara(); closeList(); continue; }
+    if (/^(-{3,}|\*{3,})$/.test(line)) { flushPara(); closeList(); out.push("<hr>"); continue; }
+    if ((m = line.match(/^(#{1,4})\s+(.*)$/))) {
+      flushPara(); closeList();
+      const level = Math.min(4, m[1].length + 1);
+      out.push(`<h${level}>${inline(m[2], refPrefix, known)}</h${level}>`); continue;
+    }
+    if ((m = line.match(HEADING_LINE))) {
+      flushPara(); closeList();
+      out.push(`<h3>${inline(m[1], refPrefix, known)}</h3>`); continue;
+    }
+    if (/^\**urgency\b/i.test(line)) {
+      flushPara(); closeList();
+      const cls = /emergency/i.test(line) ? "urgency emergency" : "urgency";
+      out.push(`<p class="${cls}">${inline(line.replace(/^\*\*(urgency[^*]*)\*\*/i, "$1"), refPrefix, known)}</p>`); continue;
+    }
+    if ((m = line.match(/^[-*•]\s+(.*)$/)) || (m = line.match(/^\d+[.)]\s+(.*)$/))) {
+      flushPara();
+      const kind = /^\d/.test(line) ? "ol" : "ul";
+      if (list !== kind) { closeList(); out.push(`<${kind}>`); list = kind; }
+      out.push(`<li>${inline(m[1], refPrefix, known)}</li>`); continue;
+    }
+    closeList(); para.push(line);
+  }
+  flushPara(); closeList();
+  return out.join("");
+}
+
+// ---------- chat ----------
+function addUserMessage(text, pics) {
+  const msg = document.createElement("div"); msg.className = "msg user";
+  if (pics.length) {
+    const row = document.createElement("div"); row.className = "photos";
+    pics.forEach((src) => { const img = document.createElement("img"); img.src = src; img.alt = "Your photo"; row.appendChild(img); });
+    msg.appendChild(row);
+  }
+  if (text) { const b = document.createElement("div"); b.className = "bubble"; b.textContent = text; msg.appendChild(b); }
+  thread.appendChild(msg);
+}
+
+function addThinking(withPhotos) {
+  const msg = document.createElement("div"); msg.className = "msg bot";
+  msg.innerHTML = `<div class="bubble thinking"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+    <span>${withPhotos ? "Looking at the photo and reading the manuals…" : "Reading the manuals…"}</span></div>`;
+  thread.appendChild(msg); scrollDown();
+  return msg;
+}
+
+function fillAnswer(msg, data) {
+  const id = ++answerCount, prefix = `ref-${id}-`;
+  const known = new Set(data.sources.map((s) => String(s.n)));
+  const bubble = document.createElement("div"); bubble.className = "bubble";
+
+  for (const w of data.warnings) {
+    const d = document.createElement("div"); d.className = "warning";
+    d.innerHTML = `<strong>Important</strong>${esc(w)}`; bubble.appendChild(d);
+  }
+  const answer = document.createElement("div"); answer.className = "answer";
+  answer.innerHTML = renderMarkdown(data.text, prefix, known);
+  bubble.appendChild(answer);
+
+  if (data.similar_pictures.length) {
+    const det = document.createElement("details"); det.open = true;
+    det.innerHTML = `<summary>Pictures in the manuals that look like your photo</summary>
+      <div class="note">Similar-looking is not proof of the same disease. Compare them yourself.</div>
+      <div class="pictures"></div>`;
+    const grid = det.querySelector(".pictures");
+    for (const p of data.similar_pictures) {
+      const fig = document.createElement("figure");
+      fig.innerHTML = `<a target="_blank" rel="noopener"><img loading="lazy" alt=""></a><figcaption></figcaption>`;
+      fig.querySelector("a").href = p.image; fig.querySelector("img").src = p.image;
+      fig.querySelector("img").alt = p.caption || "Picture from a manual";
+      fig.querySelector("figcaption").textContent = `${p.caption || ""} (${p.title}, p. ${p.page})`;
+      grid.appendChild(fig);
+    }
+    bubble.appendChild(det);
+  }
+
+  if (data.sources.length) {
+    const det = document.createElement("details"); det.open = true;
+    det.innerHTML = `<summary>References (${data.sources.length})</summary><ul class="refs"></ul>`;
+    const ul = det.querySelector(".refs");
+    for (const s of data.sources) {
+      const li = document.createElement("li"); li.id = prefix + s.n;
+      const kind = s.kind === "figure" || s.kind === "table" ? ` (${s.kind}${s.caption ? ": " + s.caption : ""})` : "";
+      li.innerHTML = `<strong>[${s.n}]</strong> <span class="t"></span><div class="file"></div>`;
+      li.querySelector(".t").textContent = `${s.title}, page ${s.page}${kind}`;
+      li.querySelector(".file").textContent = s.file || "";
+      if (s.image) {
+        const a = document.createElement("a"); a.href = s.image; a.target = "_blank"; a.rel = "noopener";
+        a.textContent = " view picture"; li.querySelector(".t").after(a);
+      }
+      ul.appendChild(li);
+    }
+    bubble.appendChild(det);
+  }
+  const note = document.createElement("div"); note.className = "note";
+  note.textContent = `Answered by ${data.model}. VirtualVet can be wrong and is not a substitute for a veterinarian.`;
+  bubble.appendChild(note);
+  msg.replaceChildren(bubble);
+}
+
+async function send(text) {
+  text = (text ?? questionBox.value).trim();
+  if (busy || (!text && !photos.length)) return;
+  busy = true; sendBtn.disabled = true;
+  $("welcome")?.remove();
+  const pics = photos; photos = []; drawPreviews();
+  questionBox.value = ""; autosize();
+  addUserMessage(text, pics);
+  const msg = addThinking(pics.length > 0);
+  try {
+    const res = await fetch("/api/ask", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ case_id: caseId, question: text, photos: pics }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.detail ? (typeof data.detail === "string" ? data.detail : "The request was not accepted.") : `Server error ${res.status}`);
+    caseId = data.case_id;
+    fillAnswer(msg, data);
+  } catch (err) {
+    msg.innerHTML = `<div class="bubble error"></div>`;
+    msg.querySelector(".bubble").textContent = `Sorry, something went wrong: ${err.message}. Please try again.`;
+  } finally {
+    busy = false; sendBtn.disabled = false; questionBox.focus();
+    msg.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+}
+
+function scrollDown() { scroller.scrollTop = scroller.scrollHeight; }
+function autosize() { questionBox.style.height = "auto"; questionBox.style.height = Math.min(180, questionBox.scrollHeight) + "px"; }
+
+sendBtn.onclick = () => send();
+questionBox.addEventListener("input", autosize);
+questionBox.addEventListener("keydown", (e) => {
+  if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); send(); }
+});
+document.querySelectorAll(".examples button").forEach((b) => b.onclick = () => send(b.textContent));
+$("newCase").onclick = async () => {
+  if (busy) return;
+  try { await fetch("/api/new", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ case_id: caseId }) }); } catch {}
+  location.reload();
+};
+</script>
+</body>
+</html>

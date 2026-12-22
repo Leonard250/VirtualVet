@@ -31,6 +31,7 @@ import os
 import re
 import sys
 import textwrap
+import threading
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -121,7 +122,8 @@ daylight, showing the affected part and the whole pig).
 9. End by asking for the one or two facts that would most change the advice (for example age, number of pigs \
 affected, temperature, how long, eating or drinking), unless the case is already clear.
 
-Use these headings, leaving out any that do not apply (no photo heading when no photo was sent):
+Format in Markdown. Put the urgency line first as plain text, then use these as "## " headings, leaving out \
+any that do not apply (no photo heading when no photo was sent):
 Urgency / What I see in the photo / Most likely causes / What to do now / Do not / Call a vet or the \
 veterinary office if / Preventing it next time"""
 
@@ -216,7 +218,16 @@ class Answer:
     model: str = ""
 
 
+@dataclass
+class Case:
+    """One conversation about one problem. The web app keeps one per browser."""
+    history: list[dict] = field(default_factory=list)   # earlier turns, as plain text
+    notes: list[str] = field(default_factory=list)      # what earlier photos showed
+
+
 class VetAgent:
+    """Shared by all conversations: models, search index and database connection."""
+
     def __init__(self):
         kb.load_env()
         self.llm = LLM()
@@ -225,14 +236,14 @@ class VetAgent:
         self.client = kb.connect()
         if not self.client.collections.exists(kb.COLLECTION):
             sys.exit(f"Collection {kb.COLLECTION} not found. Run python build_index.py first.")
-        self.history: list[dict] = []       # earlier turns of this case, as plain text
-        self.case_notes: list[str] = []     # what earlier photos showed
+        self.case = Case()                  # the terminal chat's case
+        self._search_lock = threading.Lock()  # the embedding models are not thread-safe
 
     def close(self):
         self.client.close()
 
     def new_case(self):
-        self.history, self.case_notes = [], []
+        self.case = Case()
 
     # ---- step 1: look at photos ------------------------------------------------
     def look(self, question: str, photos: list[Path]) -> dict:
@@ -245,11 +256,15 @@ class VetAgent:
         return parse_json(text)
 
     # ---- step 2: search the manuals --------------------------------------------
-    def retrieve(self, question: str, notes: dict, photos: list[Path]) -> tuple[list[dict], list[dict]]:
+    def retrieve(self, question: str, notes: dict, photos: list[Path], case: Case) -> tuple[list[dict], list[dict]]:
+        with self._search_lock:
+            return self._retrieve(question, notes, photos, case)
+
+    def _retrieve(self, question: str, notes: dict, photos: list[Path], case: Case) -> tuple[list[dict], list[dict]]:
         queries = [question] if question else []
-        if self.history:                                     # follow-up: search the whole case too
-            first = next((m["content"] for m in self.history if m["role"] == "user"), "")
-            seen_before = " ".join(self.case_notes)[:300]
+        if case.history:                                     # follow-up: search the whole case too
+            first = next((m["content"] for m in case.history if m["role"] == "user"), "")
+            seen_before = " ".join(case.notes)[:300]
             queries.append(f"pig {first[:300]} {seen_before} {question}")
         signs = notes.get("visible_signs") or []
         if signs:
@@ -298,33 +313,34 @@ class VetAgent:
             parts.append(head + "\n" + " ".join((s.get("text") or "").split()))
         return "\n\n".join(parts)
 
-    def ask(self, question: str, photos: list[Path] | None = None) -> Answer:
+    def ask(self, question: str, photos: list[Path] | None = None, case: Case | None = None) -> Answer:
+        case = case or self.case
         photos = [Path(p).expanduser() for p in (photos or [])]
         for p in photos:
             if not p.is_file():
                 raise FileNotFoundError(p)
         notes = self.look(question, photos) if photos else {}
-        sources, similar = self.retrieve(question, notes, photos)
+        sources, similar = self.retrieve(question, notes, photos, case)
 
         content = [image_block(p) for p in photos]
         message = f"FARMER'S MESSAGE:\n{question or '(only a photo, no text)'}\n"
         if notes and not notes.get("error"):
             message += f"\nWHAT A FIRST LOOK AT THE PHOTO FOUND (check it against the photo yourself):\n" \
                        f"{json.dumps(notes, ensure_ascii=False, indent=1)}\n"
-        if self.case_notes:
-            message += "\nEARLIER PHOTOS IN THIS CASE SHOWED:\n" + "\n".join(self.case_notes) + "\n"
+        if case.notes:
+            message += "\nEARLIER PHOTOS IN THIS CASE SHOWED:\n" + "\n".join(case.notes) + "\n"
         message += "\nSOURCES:\n" + (self.source_block(sources) if sources else "(nothing relevant found)")
         content.append({"type": "text", "text": message})
 
-        text, model = self.llm.ask(content, system=ANSWER_SYSTEM, history=self.history[-2 * HISTORY_TURNS:])
+        text, model = self.llm.ask(content, system=ANSWER_SYSTEM, history=case.history[-2 * HISTORY_TURNS:])
         used = sorted({int(n) for n in re.findall(r"\[(\d+)\]", text) if 0 < int(n) <= len(sources)})
         warnings = self.safety_checks(question, notes, text)
 
-        self.history += [{"role": "user", "content": (f"[sent {len(photos)} photo(s)] " if photos else "")
+        case.history += [{"role": "user", "content": (f"[sent {len(photos)} photo(s)] " if photos else "")
                           + (question or "")},
                          {"role": "assistant", "content": text}]
         if notes.get("visible_signs"):
-            self.case_notes.append("; ".join(notes["visible_signs"]))
+            case.notes.append("; ".join(notes["visible_signs"]))
         return Answer(text=text, sources=[{**sources[n - 1], "n": n} for n in used], photo_notes=notes,
                       similar_pictures=similar, warnings=warnings, model=model)
 

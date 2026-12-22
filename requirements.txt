@@ -5,3 +5,5 @@ python-dotenv     # reads LLM_API_KEY / WEAVIATE_* from .env
 weaviate-client   # build_index.py / search_test.py
 easyocr           # optional OCR engine (ocrmac is used by default on Mac)
 transformers      # SigLIP 2 image vectors (already installed with docling)
+fastapi           # web_app.py (browser chat page)
+uvicorn           # runs web_app.py

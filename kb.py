@@ -9,6 +9,7 @@ import json
 import os
 import sqlite3
 import sys
+import threading
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -74,8 +75,9 @@ class Embedder:
             sys.exit(f"The embedding model is not downloaded. Run: ollama pull {model}")
         cache_path = cache_path or output_dir() / ".embedding_cache.sqlite"
         cache_path.parent.mkdir(parents=True, exist_ok=True)
-        self.db = sqlite3.connect(str(cache_path))
+        self.db = sqlite3.connect(str(cache_path), check_same_thread=False)  # web app: used from several threads
         self.db.execute("CREATE TABLE IF NOT EXISTS emb (key TEXT PRIMARY KEY, vec TEXT)")
+        self._lock = threading.Lock()
 
     def _key(self, text: str) -> str:
         return hashlib.sha1(f"{self.model}\n{text}".encode()).hexdigest()
@@ -92,6 +94,10 @@ class Embedder:
         return vectors
 
     def embed(self, texts: list[str], prefix: str, progress: bool = False) -> list[list[float]]:
+        with self._lock:
+            return self._embed(texts, prefix, progress)
+
+    def _embed(self, texts: list[str], prefix: str, progress: bool) -> list[list[float]]:
         full = [prefix + t for t in texts]
         keys = [self._key(t) for t in full]
         found = {}
@@ -125,7 +131,7 @@ class ImageEmbedder:
         self.processor = AutoProcessor.from_pretrained(model_name)
         self.model = AutoModel.from_pretrained(model_name).to(self.device).eval()
         cache_path = cache_path or output_dir() / ".embedding_cache.sqlite"
-        self.db = sqlite3.connect(str(cache_path))
+        self.db = sqlite3.connect(str(cache_path), check_same_thread=False)  # web app: used from several threads
         self.db.execute("CREATE TABLE IF NOT EXISTS img (key TEXT PRIMARY KEY, vec TEXT)")
 
     def _features(self, out):
