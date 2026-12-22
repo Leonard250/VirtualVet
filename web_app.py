@@ -16,6 +16,7 @@ import time
 import uuid
 from contextlib import asynccontextmanager
 from pathlib import Path
+from typing import Literal
 
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
@@ -53,6 +54,7 @@ class AskRequest(BaseModel):
     case_id: str = Field(default="", max_length=64)
     question: str = Field(default="", max_length=MAX_QUESTION_CHARS)
     photos: list[str] = Field(default_factory=list, max_length=MAX_PHOTOS)   # data URLs or base64
+    language: Literal["auto", "en", "rw"] = "auto"                          # answer language
 
 
 class NewCaseRequest(BaseModel):
@@ -106,7 +108,7 @@ def ask(req: AskRequest):
             path.write_bytes(decode_photo(data))
             paths.append(path)
         try:
-            answer = agent.ask(question, paths, case=case)
+            answer = agent.ask(question, paths, case=case, language=req.language)
         except Exception as e:
             raise HTTPException(500, f"Sorry, the answer failed: {e}")
     return {
@@ -114,6 +116,7 @@ def ask(req: AskRequest):
         "text": answer.text,
         "warnings": answer.warnings,
         "model": answer.model,
+        "language": answer.language,
         "sources": [{"n": s["n"], "title": s.get("title") or s.get("source"), "file": s.get("source"),
                      "page": s.get("page"), "kind": s.get("chunk_type"), "caption": s.get("caption") or "",
                      "image": figure_url(s.get("image_path") or "")} for s in answer.sources],

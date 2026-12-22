@@ -64,9 +64,9 @@ SOURCE_NOTES = {
 
 # Diseases that must be reported to the veterinary authorities in most countries (WOAH-listed for pigs).
 REPORTABLE = {
-    "African swine fever": r"african swine fever|\bASF\b",
+    "African swine fever": r"african swine fever|\bASF\b|muryamo",
     "Classical swine fever (hog cholera)": r"classical swine fever|hog cholera|\bCSF\b",
-    "Foot-and-mouth disease": r"foot[- ]and[- ]mouth|\bFMD\b",
+    "Foot-and-mouth disease": r"foot[- ]and[- ]mouth|\bFMD\b|uburenge",
     "Swine vesicular disease": r"swine vesicular disease|\bSVD\b",
     "Vesicular stomatitis": r"vesicular stomatitis",
     "Aujeszky's disease (pseudorabies)": r"aujeszky|pseudorabies",
@@ -92,6 +92,68 @@ EMERGENCY_SIGNS = {
     "poisoning": r"poison|toxic|ate (rat bait|chemicals|pesticide)",
 }
 
+EMERGENCY_NOTICE = ("Emergency signs mentioned ({names}): get a veterinarian or animal-health worker now if you "
+                    "possibly can, and follow the first-aid steps while you wait.")
+
+# =============================================================================
+# Languages. The manuals are in English, so other languages are translated to English for the search.
+# The Kinyarwanda texts below were written for VirtualVet: have a native speaker check them.
+# =============================================================================
+LANGUAGES = {"en": "English", "rw": "Kinyarwanda"}
+ENGLISH_WORDS = set("""the a an and or but is are was were be been my our your his her their it its this that these
+those what which who how why when where do does did have has had not no with without of to in on at for from
+pig pigs sow sows piglet piglets boar boars she he they them i we you should can could will would some any very
+eat eating eats ate sick ill dead died""".split())
+
+RW_REPORT_NOTICE = ("Hashobora kuba ari indwara igomba kumenyeshwa inzego z'ubuvuzi bw'amatungo ({names}). "
+                    "Niba ubikeka: ntugire ingurube n'imwe ukura mu rugo, ntugurishe, ntubage, kandi ntukemere "
+                    "abantu baza kureba ingurube. Menyesha veterineri w'umurenge cyangwa umuganga w'amatungo "
+                    "uyu munsi. Kubimenyesha ni itegeko.")
+RW_EMERGENCY_NOTICE = ("Wavuze ibimenyetso byihutirwa ({names}): shaka umuganga w'amatungo cyangwa veterineri "
+                       "w'umurenge vuba bishoboka, kandi ukore ubutabazi bw'ibanze mu gihe ubategereje.")
+RW_NAMES = {   # names used inside the Kinyarwanda warnings; others stay in English
+    "African swine fever": "Muryamo w'ingurube (African swine fever)",
+    "Foot-and-mouth disease": "Uburenge (foot-and-mouth disease)",
+    "pigs dying": "ingurube zipfa",
+    "difficulty breathing": "guhumeka bigoranye",
+    "heavy bleeding": "kuva amaraso menshi",
+    "prolapse": "gusohoka k'urura cyangwa nyababyeyi (prolapse)",
+    "difficult farrowing": "kubyara bigoranye",
+    "cannot stand or convulsing": "kudashobora guhaguruka cyangwa kugagara",
+    "heat stroke": "ubushyuhe bukabije",
+    "poisoning": "uburozi",
+}
+
+TRANSLATE_PROMPT = """A pig farmer wrote this message to a pig-health assistant whose manuals are in English:
+
+"{text}"
+
+Return only this JSON object:
+{{"language": "the language the message is written in, in English (for example Kinyarwanda, English, French)",
+  "english": "a faithful English translation, keeping every sign, number, age, duration and medicine name"}}"""
+
+RW_ANSWER_RULES = """
+
+LANGUAGE: Write the whole answer in Kinyarwanda, the way Rwandan farmers speak: simple, clear sentences.
+- Start with exactly one of these urgency lines, then one sentence why:
+  "Urwego rw'ihutirwa: BYIHUTIRWA CYANE" (emergency), "Urwego rw'ihutirwa: BYIHUTIRWA (uyu munsi)" \
+(urgent, same day), "Urwego rw'ihutirwa: BISHOBORA GUTEGEREZA (kurikirana)" (can wait).
+- Use these "## " headings instead of the English ones, in this order, leaving out any that do not apply:
+  ## Ibyo mbona ku ifoto / ## Impamvu zishoboka / ## Icyo wakora ubu / ## Ibyo utagomba gukora / \
+## Hamagara umuganga w'amatungo cyangwa veterineri w'umurenge niba / ## Uko wabyirinda ubutaha
+- Name each disease in Kinyarwanda if farmers know a Kinyarwanda name (for example Muryamo w'ingurube for African \
+swine fever, Uburenge for foot-and-mouth disease) and always add the English name in brackets once, so a vet can \
+recognise it. Keep medicine names, numbers and units as they are. Keep the citations like [3].
+- If a technical idea has no common Kinyarwanda word, explain it in simple words instead of inventing a term.
+- Do not mix in French or English words, except a disease or medicine name in brackets. Do not say what a \
+disease is called in Kinyarwanda unless it is in the list below.
+- Use these words: veterinarian = umuganga w'amatungo; sector veterinarian = veterineri w'umurenge; \
+isolate = gushyira mu kato; fever = umuriro; diarrhoea = impiswi; antibiotics = antibiyotike; \
+vaccine = urukingo; dry (bedding, pen) = humutse (never "hatose", which means wet); warm = hashyushye; \
+sudden = gitunguranye; dehydration = kubura amazi mu mubiri; vomiting = kuruka; sow = inyagazi; piglets = ibyana by'ingurube; meat withdrawal period = igihe cyo \
+gutegereza nyuma yo kuvura mbere yo kubaga ingurube cyangwa kugurisha inyama zayo; African swine fever = \
+Muryamo w'ingurube; foot-and-mouth disease = Uburenge."""
+
 ANSWER_SYSTEM = """You are VirtualVet, a pig-health assistant for farmers, often in places where no veterinarian \
 can come quickly. You help them understand what may be wrong, keep the pig and the herd safe, and decide how \
 urgently they need professional help.
@@ -114,8 +176,8 @@ among the possibilities, say clearly that pigs must not be moved, sold or slaugh
 authorities must be told.
 6. Respect each source's note in the SOURCES list (for example, meat-inspection manuals are not treatment \
 guides; ignore product advertising).
-7. Write for a farmer: short sentences, plain words, explain any technical term once. Reply in the language \
-the farmer used. Keep the whole answer under about 450 words: at most 4 likely causes, the most important \
+7. Write for a farmer: short sentences, plain words, explain any technical term once. Write in the language \
+named under LANGUAGE at the end of these instructions. Keep the whole answer under about 450 words: at most 4 likely causes, the most important \
 actions first. In a follow-up, connect the new information with everything earlier in the case.
 8. If a photo is not of a pig, or is too unclear to judge, say so and ask for a better photo (close, in \
 daylight, showing the affected part and the whole pig).
@@ -216,6 +278,8 @@ class Answer:
     similar_pictures: list[dict] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
     model: str = ""
+    language: str = "en"
+    question_english: str = ""
 
 
 @dataclass
@@ -223,6 +287,8 @@ class Case:
     """One conversation about one problem. The web app keeps one per browser."""
     history: list[dict] = field(default_factory=list)   # earlier turns, as plain text
     notes: list[str] = field(default_factory=list)      # what earlier photos showed
+    language: str = ""                                   # "en", "rw" or another language's name
+    first_english: str = ""                              # the first question, in English, for searching
 
 
 class VetAgent:
@@ -245,6 +311,31 @@ class VetAgent:
     def new_case(self):
         self.case = Case()
 
+    # ---- step 0: language ----------------------------------------------------------
+    @staticmethod
+    def looks_english(text: str) -> bool:
+        words = re.findall(r"[a-z']+", text.lower())
+        hits = sum(w in ENGLISH_WORDS for w in words)
+        return bool(words) and (hits >= 3 or hits / len(words) >= 0.3)
+
+    def understand(self, question: str, language: str, case: Case) -> tuple[str, str]:
+        """Return (the question in English, the language to answer in).
+        language: "en", "rw", or "auto" (answer in the language the farmer wrote in)."""
+        wanted = language if language in LANGUAGES else ""
+        if not question:
+            return "", wanted or case.language or "en"
+        if wanted == "en" or (not wanted and self.looks_english(question)):
+            return question, wanted or "en"
+        try:
+            text, _ = self.llm.ask(TRANSLATE_PROMPT.format(text=question), max_tokens=800)
+            found = parse_json(text)
+        except Exception:
+            found = {}
+        english = (found.get("english") or "").strip() or question
+        detected = (found.get("language") or "").strip()
+        code = {"kinyarwanda": "rw", "english": "en"}.get(detected.lower(), detected)
+        return english, wanted or code or case.language or "en"
+
     # ---- step 1: look at photos ------------------------------------------------
     def look(self, question: str, photos: list[Path]) -> dict:
         content = [image_block(p) for p in photos]
@@ -263,7 +354,7 @@ class VetAgent:
     def _retrieve(self, question: str, notes: dict, photos: list[Path], case: Case) -> tuple[list[dict], list[dict]]:
         queries = [question] if question else []
         if case.history:                                     # follow-up: search the whole case too
-            first = next((m["content"] for m in case.history if m["role"] == "user"), "")
+            first = case.first_english
             seen_before = " ".join(case.notes)[:300]
             queries.append(f"pig {first[:300]} {seen_before} {question}")
         signs = notes.get("visible_signs") or []
@@ -313,17 +404,25 @@ class VetAgent:
             parts.append(head + "\n" + " ".join((s.get("text") or "").split()))
         return "\n\n".join(parts)
 
-    def ask(self, question: str, photos: list[Path] | None = None, case: Case | None = None) -> Answer:
+    def ask(self, question: str, photos: list[Path] | None = None, case: Case | None = None,
+            language: str = "auto") -> Answer:
+        """language: "en", "rw", or "auto" (answer in the language the farmer wrote in)."""
         case = case or self.case
         photos = [Path(p).expanduser() for p in (photos or [])]
         for p in photos:
             if not p.is_file():
                 raise FileNotFoundError(p)
-        notes = self.look(question, photos) if photos else {}
-        sources, similar = self.retrieve(question, notes, photos, case)
+        english, lang = self.understand(question, language, case)
+        case.language = lang
+        if english and not case.first_english:
+            case.first_english = english
+        notes = self.look(english, photos) if photos else {}
+        sources, similar = self.retrieve(english, notes, photos, case)
 
         content = [image_block(p) for p in photos]
         message = f"FARMER'S MESSAGE:\n{question or '(only a photo, no text)'}\n"
+        if english and english != question:
+            message += f"(English translation, for reference: {english})\n"
         if notes and not notes.get("error"):
             message += f"\nWHAT A FIRST LOOK AT THE PHOTO FOUND (check it against the photo yourself):\n" \
                        f"{json.dumps(notes, ensure_ascii=False, indent=1)}\n"
@@ -332,9 +431,16 @@ class VetAgent:
         message += "\nSOURCES:\n" + (self.source_block(sources) if sources else "(nothing relevant found)")
         content.append({"type": "text", "text": message})
 
-        text, model = self.llm.ask(content, system=ANSWER_SYSTEM, history=case.history[-2 * HISTORY_TURNS:])
+        system = ANSWER_SYSTEM
+        if lang == "rw":
+            system += RW_ANSWER_RULES
+        elif lang != "en":
+            system += f"\n\nLANGUAGE: Write the whole answer in {lang}. Keep the citations like [3]."
+        else:
+            system += "\n\nLANGUAGE: Write the answer in English."
+        text, model = self.llm.ask(content, system=system, history=case.history[-2 * HISTORY_TURNS:])
         used = sorted({int(n) for n in re.findall(r"\[(\d+)\]", text) if 0 < int(n) <= len(sources)})
-        warnings = self.safety_checks(question, notes, text)
+        warnings = self.safety_checks(english, notes, text, lang)
 
         case.history += [{"role": "user", "content": (f"[sent {len(photos)} photo(s)] " if photos else "")
                           + (question or "")},
@@ -342,22 +448,24 @@ class VetAgent:
         if notes.get("visible_signs"):
             case.notes.append("; ".join(notes["visible_signs"]))
         return Answer(text=text, sources=[{**sources[n - 1], "n": n} for n in used], photo_notes=notes,
-                      similar_pictures=similar, warnings=warnings, model=model)
+                      similar_pictures=similar, warnings=warnings, model=model, language=lang,
+                      question_english=english)
 
     # ---- step 4: fixed safety rules ---------------------------------------------
     @staticmethod
-    def safety_checks(question: str, notes: dict, answer: str) -> list[str]:
-        seen_text = " ".join([question, json.dumps(notes, ensure_ascii=False), answer])
+    def safety_checks(question_english: str, notes: dict, answer: str, lang: str = "en") -> list[str]:
+        """question_english: the farmer's message in English (the sign patterns are English)."""
+        rw = lang == "rw"
+        names = (lambda found: ", ".join(RW_NAMES.get(n, n) for n in found)) if rw else ", ".join
+        seen_text = " ".join([question_english, json.dumps(notes, ensure_ascii=False), answer])
         warnings = []
         reportable = [name for name, pattern in REPORTABLE.items() if re.search(pattern, seen_text, re.I)]
         if reportable:
-            warnings.append(REPORT_NOTICE.format(names=", ".join(reportable)))
-        farmer_text = " ".join([question, " ".join(notes.get("visible_signs") or [])])
+            warnings.append((RW_REPORT_NOTICE if rw else REPORT_NOTICE).format(names=names(reportable)))
+        farmer_text = " ".join([question_english, " ".join(notes.get("visible_signs") or [])])
         emergencies = [name for name, pattern in EMERGENCY_SIGNS.items() if re.search(pattern, farmer_text, re.I)]
         if emergencies:
-            warnings.append(f"Emergency signs mentioned ({', '.join(emergencies)}): get a veterinarian or "
-                            "animal-health worker now if you possibly can, and follow the first-aid steps "
-                            "while you wait.")
+            warnings.append((RW_EMERGENCY_NOTICE if rw else EMERGENCY_NOTICE).format(names=names(emergencies)))
         return warnings
 
 
@@ -402,12 +510,14 @@ def main():
     parser = argparse.ArgumentParser(description="Ask VirtualVet about a pig.")
     parser.add_argument("question", nargs="*", help="ask one question and exit")
     parser.add_argument("--photo", action="append", default=[], help="photo of the pig (can repeat)")
+    parser.add_argument("--lang", default="auto", choices=["auto", *LANGUAGES],
+                        help="answer language: auto (same as the question), en or rw (Kinyarwanda)")
     args = parser.parse_args()
 
     agent = VetAgent()
     try:
         if args.question or args.photo:
-            show(agent.ask(" ".join(args.question), args.photo))
+            show(agent.ask(" ".join(args.question), args.photo, language=args.lang))
             return
         print("VirtualVet. Describe the problem. Attach photos with:  photo: /path/pig.jpg | your question")
         print("Type 'new' for a new case, or an empty line to quit.")
@@ -424,7 +534,7 @@ def main():
                 continue
             question, photos = split_photo_line(line)
             try:
-                show(agent.ask(question, photos))
+                show(agent.ask(question, photos, language=args.lang))
             except FileNotFoundError as e:
                 print(f"Photo not found: {e}")
             except Exception as e:
